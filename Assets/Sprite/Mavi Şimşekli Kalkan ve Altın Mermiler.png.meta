@@ -1,0 +1,1510 @@
+fileFormatVersion: 2
+guid: 33b8a969bae1c4028874d1852273e6c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4161419394809688593
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_0"
+  - first:
+      213: -8334100981886163168
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_1"
+  - first:
+      213: -9028154665372271434
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_2"
+  - first:
+      213: 4900633700708257994
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_3"
+  - first:
+      213: 6683279940028784022
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_4"
+  - first:
+      213: 6152538754175039998
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_5"
+  - first:
+      213: -919656446696860992
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_6"
+  - first:
+      213: 8390188629212436352
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_7"
+  - first:
+      213: -2808531567530038467
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_8"
+  - first:
+      213: -5084580642130392642
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_9"
+  - first:
+      213: -9113790892589771579
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_10"
+  - first:
+      213: -6756293674930318707
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_11"
+  - first:
+      213: 2480061307018609471
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_12"
+  - first:
+      213: 5641744988027702964
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_13"
+  - first:
+      213: 2449448745301252526
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_14"
+  - first:
+      213: 6440080685787204870
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_15"
+  - first:
+      213: -3275492523141246051
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_16"
+  - first:
+      213: 47745663250812315
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_17"
+  - first:
+      213: 6915450572894570196
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_18"
+  - first:
+      213: 22856833027751799
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_19"
+  - first:
+      213: -1077402032862106758
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_20"
+  - first:
+      213: -6829881826869098399
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_21"
+  - first:
+      213: 7830006940699364284
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_22"
+  - first:
+      213: -7694830742640355731
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_23"
+  - first:
+      213: 6884034888251264835
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_24"
+  - first:
+      213: 2238947282404584157
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_25"
+  - first:
+      213: -3056529218810880752
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_26"
+  - first:
+      213: -4445532329622819518
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_27"
+  - first:
+      213: 9003413731097890000
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_28"
+  - first:
+      213: -4286885310330325711
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_29"
+  - first:
+      213: 61066742967054803
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_30"
+  - first:
+      213: -6764927226865833747
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_31"
+  - first:
+      213: 1875036793048793517
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_32"
+  - first:
+      213: -8794784571981588674
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_33"
+  - first:
+      213: 1599911712818031709
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_34"
+  - first:
+      213: -7949672518059400653
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_35"
+  - first:
+      213: 6028169556733600502
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_36"
+  - first:
+      213: -6585068620661778152
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_37"
+  - first:
+      213: 3105150607020726967
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_38"
+  - first:
+      213: -5742978104494570431
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_39"
+  - first:
+      213: 7819451650850513060
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_40"
+  - first:
+      213: -5515203276921155705
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_41"
+  - first:
+      213: 4879751990552548578
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_42"
+  - first:
+      213: 6452530873229608153
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_43"
+  - first:
+      213: -3578519826575532088
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_44"
+  - first:
+      213: 4068423066410949737
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_45"
+  - first:
+      213: -171366997835438982
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_46"
+  - first:
+      213: -3740870864149676593
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_47"
+  - first:
+      213: 6263255833532058743
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_48"
+  - first:
+      213: -215849842627034439
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_49"
+  - first:
+      213: -1389625554090609280
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_50"
+  - first:
+      213: -5548778839448164700
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_51"
+  - first:
+      213: -2960226917855126385
+    second: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_52"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_0"
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 813
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed82facb1baf36c0800000000000000
+      internalID: -4161419394809688593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_1"
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 795
+        width: 60
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027e07c1053575c80800000000000000
+      internalID: -8334100981886163168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_2"
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 858
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc33314a2d85b280800000000000000
+      internalID: -9028154665372271434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_3"
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 838
+        width: 71
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac01609d26c820440800000000000000
+      internalID: 4900633700708257994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_4"
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 854
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dd8e722b7cfbc50800000000000000
+      internalID: 6683279940028784022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_5"
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 840
+        width: 59
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef97d6d3665326550800000000000000
+      internalID: 6152538754175039998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_6"
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 834
+        width: 50
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c25c339559bc33f0800000000000000
+      internalID: -919656446696860992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_7"
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 717
+        width: 154
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0879abaea10ff6470800000000000000
+      internalID: 8390188629212436352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 775
+        width: 74
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba6e86b671609d0800000000000000
+      internalID: -2808531567530038467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_9"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 809
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb98df168d0ff69b0800000000000000
+      internalID: -5084580642130392642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_10"
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 815
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c41ff9587f458180800000000000000
+      internalID: -9113790892589771579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_11"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 821
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d825f83f2b2dc32a0800000000000000
+      internalID: -6756293674930318707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_12"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 789
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33090a6e92fa6220800000000000000
+      internalID: 2480061307018609471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_13"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 819
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be4bb4ec218b4e40800000000000000
+      internalID: 5641744988027702964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_14"
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 819
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea91537f7a03ef120800000000000000
+      internalID: 2449448745301252526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_15"
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 821
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d43314343cf5950800000000000000
+      internalID: 6440080685787204870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_16"
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 821
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93d7bd87ec1b82d0800000000000000
+      internalID: -3275492523141246051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_17"
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 791
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d41a18d60a9a000800000000000000
+      internalID: 47745663250812315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_18"
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 797
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6072b08ad98ff50800000000000000
+      internalID: 6915450572894570196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_19"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 819
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f3f452b24315000800000000000000
+      internalID: 22856833027751799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_20"
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 766
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b68f63f8c4c01f0800000000000000
+      internalID: -1077402032862106758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_21"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 805
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168429b2aa26731a0800000000000000
+      internalID: -6829881826869098399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_22"
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 797
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb8a31d3d5c9ac60800000000000000
+      internalID: 7830006940699364284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_23"
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 791
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d669a226538763590800000000000000
+      internalID: -7694830742640355731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_24"
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 803
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fcc97f141098f50800000000000000
+      internalID: 6884034888251264835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_25"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 806
+        height: 779
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda2d8ed0b6521f10800000000000000
+      internalID: 2238947282404584157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_26"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 778
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ddc23aed60595d0800000000000000
+      internalID: -3056529218810880752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_27"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 750
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d215f46eb4e42c0800000000000000
+      internalID: -4445532329622819518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_28"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 775
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcc6f7161d82fc70800000000000000
+      internalID: 9003413731097890000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_29"
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 731
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135bbece58ce184c0800000000000000
+      internalID: -4286885310330325711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_30"
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 584
+        width: 129
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1342211e3f8d000800000000000000
+      internalID: 61066742967054803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_31"
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 497
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de82b4f77862e12a0800000000000000
+      internalID: -6764927226865833747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_32"
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 476
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da106766708750a10800000000000000
+      internalID: 1875036793048793517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_33"
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 59
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3793fe4706a2f580800000000000000
+      internalID: -8794784571981588674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_34"
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 88
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c6182e937043610800000000000000
+      internalID: 1599911712818031709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_35"
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 94
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3326268c6f61da190800000000000000
+      internalID: -7949672518059400653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_36"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 90
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f22ee2f54c58a350800000000000000
+      internalID: 6028169556733600502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_37"
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 92
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81912eb8af22d94a0800000000000000
+      internalID: -6585068620661778152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_38"
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 65
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba1f897606b71b20800000000000000
+      internalID: 3105150607020726967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_39"
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 61
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14441c077d7dc40b0800000000000000
+      internalID: -5742978104494570431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_40"
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a06943e8d5448c60800000000000000
+      internalID: 7819451650850513060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_41"
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 41
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f4b0727df0673b0800000000000000
+      internalID: -5515203276921155705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_42"
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 63
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4d3e4d49c58b340800000000000000
+      internalID: 4879751990552548578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_43"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 62
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4871964aefb8950800000000000000
+      internalID: 6452530873229608153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_44"
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 65
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfd5437d2b865ec0800000000000000
+      internalID: -3578519826575532088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_45"
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 63
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c1e653931f57830800000000000000
+      internalID: 4068423066410949737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_46"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 51
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a742bc79f9e2f9df0800000000000000
+      internalID: -171366997835438982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_47"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdffbfd4c1c51cc0800000000000000
+      internalID: -3740870864149676593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_48"
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 35
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c42171ffd8be650800000000000000
+      internalID: 6263255833532058743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_49"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 29
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2446536b5210df0800000000000000
+      internalID: -215849842627034439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_50"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 21
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085bf9dcbee07bce0800000000000000
+      internalID: -1389625554090609280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_51"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 12
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6ec715b07cef2b0800000000000000
+      internalID: -5548778839448164700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_52"
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 0
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c12ba5d492be6d0800000000000000
+      internalID: -2960226917855126385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_0": -4161419394809688593
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_1": -8334100981886163168
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_10": -9113790892589771579
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_11": -6756293674930318707
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_12": 2480061307018609471
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_13": 5641744988027702964
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_14": 2449448745301252526
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_15": 6440080685787204870
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_16": -3275492523141246051
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_17": 47745663250812315
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_18": 6915450572894570196
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_19": 22856833027751799
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_2": -9028154665372271434
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_20": -1077402032862106758
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_21": -6829881826869098399
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_22": 7830006940699364284
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_23": -7694830742640355731
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_24": 6884034888251264835
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_25": 2238947282404584157
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_26": -3056529218810880752
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_27": -4445532329622819518
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_28": 9003413731097890000
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_29": -4286885310330325711
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_3": 4900633700708257994
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_30": 61066742967054803
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_31": -6764927226865833747
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_32": 1875036793048793517
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_33": -8794784571981588674
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_34": 1599911712818031709
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_35": -7949672518059400653
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_36": 6028169556733600502
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_37": -6585068620661778152
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_38": 3105150607020726967
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_39": -5742978104494570431
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_4": 6683279940028784022
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_40": 7819451650850513060
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_41": -5515203276921155705
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_42": 4879751990552548578
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_43": 6452530873229608153
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_44": -3578519826575532088
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_45": 4068423066410949737
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_46": -171366997835438982
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_47": -3740870864149676593
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_48": 6263255833532058743
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_49": -215849842627034439
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_5": 6152538754175039998
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_50": -1389625554090609280
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_51": -5548778839448164700
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_52": -2960226917855126385
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_6": -919656446696860992
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_7": 8390188629212436352
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_8": -2808531567530038467
+      "Mavi \u015Eim\u015Fekli Kalkan ve Alt\u0131n Mermiler_9": -5084580642130392642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

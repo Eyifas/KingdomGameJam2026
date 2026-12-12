@@ -19,6 +19,37 @@ public class PlayerHealth : MonoBehaviour
     private PlayerShield playerShield;
     private PlayerAimDirection aimDirection;
 
+    // CANLANDIRMA SİSTEMİ
+    [Header("Revive Settings")]
+
+    public float reviveRange = 1.5f;
+    public float reviveDuration = 3f;
+    public int reviveHealth = 30;
+    public float reviveProtectionDuration = 2f;
+
+    public ParticleSystem reviveEffect;
+
+    private float reviveTimer;
+    private float reviveProtectionUntil;
+
+    public bool IsReviving =>
+        isDead && reviveTimer > 0f;
+
+    public float ReviveProgress =>
+        Mathf.Clamp01(
+            reviveTimer / Mathf.Max(0.01f, reviveDuration)
+        );
+
+    public bool IsReviveProtected =>
+        !isDead && Time.time < reviveProtectionUntil;
+
+    // FİZİK AYARLARI
+    private Rigidbody2D rb;
+    private RigidbodyType2D originalBodyType;
+
+    private Collider2D[] playerColliders;
+    private bool[] originalTriggerStates;
+
     // ÖLÜM GÖRSELLERİ
     [Header("Death Visuals")]
 
@@ -78,7 +109,23 @@ public class PlayerHealth : MonoBehaviour
         healthBar.maxValue = maxHealth;
         healthBar.value = currentHealth;
 
-        // Sadece yaşayan karakterin renklerini yönet.
+        // Başlangıç fizik ayarlarını sakla.
+        rb = GetComponent<Rigidbody2D>();
+        originalBodyType = rb.bodyType;
+
+        playerColliders =
+            GetComponentsInChildren<Collider2D>(true);
+
+        originalTriggerStates =
+            new bool[playerColliders.Length];
+
+        for (int i = 0; i < playerColliders.Length; i++)
+        {
+            originalTriggerStates[i] =
+                playerColliders[i].isTrigger;
+        }
+
+        // Yaşayan karakterin renklerini sakla.
         sprites = aliveVisual != null
             ? aliveVisual.GetComponentsInChildren<SpriteRenderer>()
             : GetComponentsInChildren<SpriteRenderer>();
@@ -92,6 +139,144 @@ public class PlayerHealth : MonoBehaviour
 
         if (deadVisual != null)
             deadVisual.SetActive(false);
+    }
+
+    private void Update()
+    {
+        if (isDead)
+            CheckRevive();
+    }
+
+    // CANLANDIRMA KONTROLÜ
+    private void CheckRevive()
+    {
+        if (otherPlayer == null || otherPlayer.isDead)
+        {
+            reviveTimer = 0f;
+            return;
+        }
+
+        float distance = Vector2.Distance(
+            transform.position,
+            otherPlayer.transform.position
+        );
+
+        // Diğer oyuncu yeterince yakınsa süreyi artır.
+        if (distance <= reviveRange)
+        {
+            reviveTimer += Time.deltaTime;
+
+            if (reviveTimer >= reviveDuration)
+            {
+                Revive();
+            }
+        }
+        else
+        {
+            // Uzaklaşırsa süre sıfırlanır.
+            reviveTimer = 0f;
+        }
+    }
+
+    // YENİDEN CANLANMA
+    private void Revive()
+    {
+        if (!isDead)
+            return;
+
+        isDead = false;
+        reviveTimer = 0f;
+
+        currentHealth =
+            Mathf.Clamp(reviveHealth, 1, maxHealth);
+
+        healthBar.value = currentHealth;
+
+        // Geçici dokunulmazlık.
+        reviveProtectionUntil =
+            Time.time + reviveProtectionDuration;
+
+        nextDamageTime = 0f;
+
+        healFlashUntil = 0f;
+        separationFlashUntil = 0f;
+
+        wasSeparating = false;
+        bondTintApplied = false;
+
+        // Cesedi gizle.
+        if (deadVisual != null)
+            deadVisual.SetActive(false);
+
+        // Yaşayan karakteri geri getir.
+        if (aliveVisual != null)
+            aliveVisual.SetActive(true);
+
+        // Nişangâhı geri getir.
+        if (aimPivot != null)
+            aimPivot.SetActive(true);
+
+        ResetColors();
+
+        // Collider'ları eski hallerine döndür.
+        for (int i = 0; i < playerColliders.Length; i++)
+        {
+            playerColliders[i].isTrigger =
+                originalTriggerStates[i];
+        }
+
+        // Fizik sistemini geri aç.
+        rb.bodyType = originalBodyType;
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+
+        // Animasyonu doğru duruşla başlat.
+        if (aliveVisual != null)
+        {
+            Animator animator =
+                aliveVisual.GetComponentInChildren<Animator>();
+
+            if (animator != null)
+            {
+                Vector2 direction = aimDirection != null
+                    ? aimDirection.CurrentDirection
+                    : Vector2.down;
+
+                animator.Play(
+                    "Idle" + GetDirectionName(direction),
+                    0,
+                    0f
+                );
+            }
+        }
+
+        // Hareket sistemlerini geri aç.
+        if (GetComponent<Player1Movement>() != null)
+            GetComponent<Player1Movement>().enabled = true;
+
+        if (GetComponent<Player2Movement>() != null)
+            GetComponent<Player2Movement>().enabled = true;
+
+        // Ateş etme sistemini geri aç.
+        if (GetComponent<PlayerShooting>() != null)
+            GetComponent<PlayerShooting>().enabled = true;
+
+        // Animasyon kontrolünü geri aç.
+        if (GetComponent<PlayerAnimation>() != null)
+            GetComponent<PlayerAnimation>().enabled = true;
+
+        // YENİ: Canlandırma patlaması.
+        if (reviveEffect != null)
+        {
+            reviveEffect.Stop(
+                true,
+                ParticleSystemStopBehavior.StopEmittingAndClear
+            );
+
+            reviveEffect.Play();
+        }
+
+        Debug.Log(gameObject.name + " yeniden canlandı!");
     }
 
     private void LateUpdate()
@@ -187,11 +372,13 @@ public class PlayerHealth : MonoBehaviour
         CheckDamage(other);
     }
 
+    // HASAR KONTROLÜ
     private void CheckDamage(Collider2D other)
     {
-        if (isDead)
+        if (isDead || IsReviveProtected)
             return;
 
+        // Shield aktifken hasar alma.
         if (playerShield != null &&
             playerShield.IsShieldActive)
             return;
@@ -211,7 +398,7 @@ public class PlayerHealth : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        if (isDead)
+        if (isDead || IsReviveProtected)
             return;
 
         if (playerShield != null &&
@@ -239,7 +426,6 @@ public class PlayerHealth : MonoBehaviour
     }
 
     // BOND HEALING
-
     public void Heal(int amount)
     {
         if (isDead || currentHealth >= maxHealth ||
@@ -279,6 +465,7 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+    // HASAR RENK EFEKTİ
     private IEnumerator DamageFlash()
     {
         for (int i = 0; i < sprites.Length; i++)
@@ -303,8 +490,32 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    // SEKİZ YÖNLÜ ÖLÜM GÖRSELİ
+    // YÖNÜ BELİRLE
+    private string GetDirectionName(Vector2 direction)
+    {
+        bool horizontal =
+            Mathf.Abs(direction.x) > 0.1f;
 
+        bool vertical =
+            Mathf.Abs(direction.y) > 0.1f;
+
+        if (horizontal && vertical)
+        {
+            return direction.y > 0
+                ? "DiagonalBack"
+                : "DiagonalFront";
+        }
+
+        if (horizontal)
+            return "Side";
+
+        if (direction.y > 0)
+            return "Back";
+
+        return "Front";
+    }
+
+    // SEKİZ YÖNLÜ ÖLÜM GÖRSELİ
     private void ShowDeathVisual()
     {
         if (deadVisual == null)
@@ -320,52 +531,50 @@ public class PlayerHealth : MonoBehaviour
         if (deadRenderer == null)
             return;
 
-        bool horizontal =
-            Mathf.Abs(direction.x) > 0.1f;
-
-        bool vertical =
-            Mathf.Abs(direction.y) > 0.1f;
-
         Sprite selectedSprite;
 
-        if (horizontal && vertical)
+        switch (GetDirectionName(direction))
         {
-            selectedSprite = direction.y > 0
-                ? deathDiagonalBack
-                : deathDiagonalFront;
-        }
-        else if (horizontal)
-        {
-            selectedSprite = deathSide;
-        }
-        else if (direction.y > 0)
-        {
-            selectedSprite = deathBack;
-        }
-        else
-        {
-            selectedSprite = deathFront;
+            case "DiagonalBack":
+                selectedSprite = deathDiagonalBack;
+                break;
+
+            case "DiagonalFront":
+                selectedSprite = deathDiagonalFront;
+                break;
+
+            case "Side":
+                selectedSprite = deathSide;
+                break;
+
+            case "Back":
+                selectedSprite = deathBack;
+                break;
+
+            default:
+                selectedSprite = deathFront;
+                break;
         }
 
         if (selectedSprite != null)
             deadRenderer.sprite = selectedSprite;
 
-        deadRenderer.flipX =
-            horizontal && direction.x < 0;
-
+        deadRenderer.flipX = direction.x < -0.1f;
         deadRenderer.color = Color.white;
 
         deadVisual.SetActive(true);
     }
 
     // ÖLÜM SİSTEMİ
-
     private void Die()
     {
         if (isDead)
             return;
 
         isDead = true;
+
+        reviveTimer = 0f;
+        reviveProtectionUntil = 0f;
 
         healFlashUntil = 0f;
 
@@ -385,7 +594,6 @@ public class PlayerHealth : MonoBehaviour
 
         ResetColors();
 
-        // Ölüm görselini göster.
         ShowDeathVisual();
 
         // Yaşayan karakteri gizle.
@@ -396,18 +604,14 @@ public class PlayerHealth : MonoBehaviour
         if (aimPivot != null)
             aimPivot.SetActive(false);
 
-        // Fiziksel çarpışmayı kaldır.
-        foreach (Collider2D col in
-                 GetComponentsInChildren<Collider2D>())
+        // Cesedin üzerinden geçilebilsin.
+        foreach (Collider2D col in playerColliders)
         {
             col.isTrigger = true;
         }
 
-        Rigidbody2D rb = GetComponent<Rigidbody2D>();
-
         rb.linearVelocity = Vector2.zero;
         rb.angularVelocity = 0f;
-
         rb.bodyType = RigidbodyType2D.Kinematic;
 
         // Hareketi kapat.

@@ -1,0 +1,1198 @@
+fileFormatVersion: 2
+guid: 93d1fc22a451f44dc9a771b6109463ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 764521912539624989
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_0"
+  - first:
+      213: -4172384267429027033
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_1"
+  - first:
+      213: 2912928419274545326
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_2"
+  - first:
+      213: -4866871117742290941
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_3"
+  - first:
+      213: -5081155807326053425
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_4"
+  - first:
+      213: 2693967552399762838
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_5"
+  - first:
+      213: 8899783644819451190
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_6"
+  - first:
+      213: -2377067079679855694
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_7"
+  - first:
+      213: 961084430136048429
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_8"
+  - first:
+      213: 6931314817796994040
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_9"
+  - first:
+      213: 2745092601492294484
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_10"
+  - first:
+      213: -4257549784885455027
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_11"
+  - first:
+      213: 878892343892924608
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_12"
+  - first:
+      213: -7255205651049520924
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_13"
+  - first:
+      213: -5567706532282760775
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_14"
+  - first:
+      213: -6068326335313024256
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_15"
+  - first:
+      213: -8575343130334657782
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_16"
+  - first:
+      213: 7447995754118293519
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_17"
+  - first:
+      213: -7806650930274915840
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_18"
+  - first:
+      213: 6617786979355795650
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_19"
+  - first:
+      213: -5599824105753703780
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_20"
+  - first:
+      213: 5190832103449928390
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_21"
+  - first:
+      213: -7831416483628684483
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_22"
+  - first:
+      213: -3623587678545448162
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_23"
+  - first:
+      213: 7219752558268425842
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_24"
+  - first:
+      213: 382198725862931876
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_25"
+  - first:
+      213: -5704814211991203258
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_26"
+  - first:
+      213: 4735668395650083655
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_27"
+  - first:
+      213: -7581254264789380691
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_28"
+  - first:
+      213: 7973912519543269751
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_29"
+  - first:
+      213: 4209125822613181492
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_30"
+  - first:
+      213: -5115684904390038857
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_31"
+  - first:
+      213: -2321598173927046538
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_32"
+  - first:
+      213: -7581816874923039527
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_33"
+  - first:
+      213: 8486497982915147173
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_34"
+  - first:
+      213: 7710335654568782588
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_35"
+  - first:
+      213: -1694299389841819672
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_36"
+  - first:
+      213: 7952456679868981990
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_37"
+  - first:
+      213: -7676572768347361671
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_38"
+  - first:
+      213: -3544578169900086830
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_39"
+  - first:
+      213: -4814258523890885227
+    second: "Alevli Mekanik Enerji Reakt\xF6r\xFC_40"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d163debf0a02c9a00800000000000000
+      internalID: 764521912539624989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_1"
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1121
+        width: 76
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723e6717d96b816c0800000000000000
+      internalID: -4172384267429027033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_2"
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1124
+        width: 85
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8dff6c6fccc6820800000000000000
+      internalID: 2912928419274545326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_3"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1018
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308cc531186657cb0800000000000000
+      internalID: -4866871117742290941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_4"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 1061
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbdaefd6bb1c79b0800000000000000
+      internalID: -5081155807326053425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_5"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 1050
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69567353735e26520800000000000000
+      internalID: 2693967552399762838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_6"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 927
+        width: 105
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d6b476212628b70800000000000000
+      internalID: 8899783644819451190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_7"
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 941
+        width: 113
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b33864d516f20fd0800000000000000
+      internalID: -2377067079679855694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_8"
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 886
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bfa697235765d00800000000000000
+      internalID: 961084430136048429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_9"
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 797
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3f0356a1af03060800000000000000
+      internalID: 6931314817796994040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_10"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 714
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b408b4d27881620800000000000000
+      internalID: 2745092601492294484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_11"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 556
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d479c5237052ae4c0800000000000000
+      internalID: -4257549784885455027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 5
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c85c812ee3723c00800000000000000
+      internalID: 878892343892924608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_13"
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 483
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e069cc66e4505b90800000000000000
+      internalID: -7255205651049520924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_14"
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 423
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b10aa968688bb2b0800000000000000
+      internalID: -5567706532282760775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_15"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 350
+        width: 93
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00be4827959f8cba0800000000000000
+      internalID: -6068326335313024256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_16"
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 335
+        width: 102
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0301596bd24ef880800000000000000
+      internalID: -8575343130334657782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_17"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 407
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08a6dc5da89c5760800000000000000
+      internalID: 7447995754118293519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_18"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 295
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aad7f175439a390800000000000000
+      internalID: -7806650930274915840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_19"
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 233
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c025b7f13a17db50800000000000000
+      internalID: 6617786979355795650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_20"
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 111
+        width: 77
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a81eb15ad6942b0800000000000000
+      internalID: -5599824105753703780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_21"
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 128
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2a3debb4a890840800000000000000
+      internalID: 5190832103449928390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_22"
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 136
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b6c256338315390800000000000000
+      internalID: -7831416483628684483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_23"
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 97
+        width: 84
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13f0d7743e66bdc0800000000000000
+      internalID: -3623587678545448162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_24"
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 97
+        width: 55
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276aec923b6b13460800000000000000
+      internalID: 7219752558268425842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_25"
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 115
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adbaa857b7dd4500800000000000000
+      internalID: 382198725862931876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_26"
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 107
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6421aa813bd64d0b0800000000000000
+      internalID: -5704814211991203258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_27"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 103
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b64c0b05978b140800000000000000
+      internalID: 4735668395650083655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_28"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 103
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da15053d969f9c690800000000000000
+      internalID: -7581254264789380691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_29"
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779aa6d503709ae60800000000000000
+      internalID: 7973912519543269751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_30"
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 97
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43458cf72a1d96a30800000000000000
+      internalID: 4209125822613181492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_31"
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 101
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bae00bfeaf6109b0800000000000000
+      internalID: -5115684904390038857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_32"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 81
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67202ebd2c608cfd0800000000000000
+      internalID: -2321598173927046538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_33"
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 89
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d46622f8b9f7c690800000000000000
+      internalID: -7581816874923039527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_34"
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 82
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5f9bab3f816c570800000000000000
+      internalID: 8486497982915147173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_35"
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 85
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfae99d3d6d900b60800000000000000
+      internalID: 7710335654568782588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_36"
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 61
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e731558ea3ac78e0800000000000000
+      internalID: -1694299389841819672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_37"
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 45
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2e547673dcc5e60800000000000000
+      internalID: 7952456679868981990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_38"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee73a4db5577590800000000000000
+      internalID: -7676572768347361671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_39"
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 47
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d940883fe02fcec0800000000000000
+      internalID: -3544578169900086830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Alevli Mekanik Enerji Reakt\xF6r\xFC_40"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 49
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d569a2161503db0800000000000000
+      internalID: -4814258523890885227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_0": 764521912539624989
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_1": -4172384267429027033
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_10": 2745092601492294484
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_11": -4257549784885455027
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_12": 878892343892924608
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_13": -7255205651049520924
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_14": -5567706532282760775
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_15": -6068326335313024256
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_16": -8575343130334657782
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_17": 7447995754118293519
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_18": -7806650930274915840
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_19": 6617786979355795650
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_2": 2912928419274545326
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_20": -5599824105753703780
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_21": 5190832103449928390
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_22": -7831416483628684483
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_23": -3623587678545448162
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_24": 7219752558268425842
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_25": 382198725862931876
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_26": -5704814211991203258
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_27": 4735668395650083655
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_28": -7581254264789380691
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_29": 7973912519543269751
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_3": -4866871117742290941
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_30": 4209125822613181492
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_31": -5115684904390038857
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_32": -2321598173927046538
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_33": -7581816874923039527
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_34": 8486497982915147173
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_35": 7710335654568782588
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_36": -1694299389841819672
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_37": 7952456679868981990
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_38": -7676572768347361671
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_39": -3544578169900086830
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_4": -5081155807326053425
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_40": -4814258523890885227
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_5": 2693967552399762838
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_6": 8899783644819451190
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_7": -2377067079679855694
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_8": 961084430136048429
+      "Alevli Mekanik Enerji Reakt\xF6r\xFC_9": 6931314817796994040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
