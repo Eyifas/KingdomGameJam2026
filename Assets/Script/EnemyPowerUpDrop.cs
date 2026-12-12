@@ -5,6 +5,7 @@ public class EnemyPowerUpDrop : MonoBehaviour
 {
     public GameObject rapidFirePrefab;
     public GameObject shieldPrefab;
+    public GameObject shockwavePrefab;
 
     [Range(0f, 1f)]
     public float dropChance = 0.1f;
@@ -17,7 +18,6 @@ public class EnemyPowerUpDrop : MonoBehaviour
 
     public void TryDrop()
     {
-        // Toplanan veya kaybolan power-up'ları çıkar.
         activePowerUps.RemoveAll(item => item == null);
 
         if (activePowerUps.Count >= maxActivePowerUps)
@@ -26,22 +26,31 @@ public class EnemyPowerUpDrop : MonoBehaviour
         if (Random.value >= dropChance)
             return;
 
-        // Rastgele power-up seç.
+        float randomValue = Random.value;
+
         GameObject selectedPrefab;
 
-        if (Random.value < 0.5f)
+        // Rapid Fire: %45
+        if (randomValue < 0.45f)
         {
             selectedPrefab = rapidFirePrefab;
         }
-        else
+
+        // Shield: %35
+        else if (randomValue < 0.80f)
         {
             selectedPrefab = shieldPrefab;
+        }
+
+        // Shockwave: %20
+        else
+        {
+            selectedPrefab = shockwavePrefab;
         }
 
         if (selectedPrefab == null)
             return;
 
-        // İskeletin öldüğü yerde oluştur.
         GameObject powerUp = Instantiate(
             selectedPrefab,
             transform.position,
@@ -50,7 +59,6 @@ public class EnemyPowerUpDrop : MonoBehaviour
 
         activePowerUps.Add(powerUp);
 
-        // Toplanmazsa 5 saniye sonra sil.
         Destroy(powerUp, powerUpLifeTime);
     }
 }

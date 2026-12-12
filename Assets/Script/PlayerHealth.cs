@@ -56,7 +56,6 @@ public class PlayerHealth : MonoBehaviour
         currentHealth = maxHealth;
         isDead = false;
 
-        // Kalkan bileşenini bul.
         playerShield = GetComponent<PlayerShield>();
 
         healthBar.maxValue = maxHealth;
@@ -152,17 +151,33 @@ public class PlayerHealth : MonoBehaviour
         bondTintApplied = true;
     }
 
+    // FİZİKSEL COLLIDER
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        CheckDamage(collision);
+        CheckDamage(collision.collider);
     }
 
     private void OnCollisionStay2D(Collision2D collision)
     {
-        CheckDamage(collision);
+        CheckDamage(collision.collider);
     }
 
-    private void CheckDamage(Collision2D collision)
+    // VÜCUT HASAR COLLIDER'I
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        CheckDamage(other);
+    }
+
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        CheckDamage(other);
+    }
+
+    // HASAR KONTROLÜ
+
+    private void CheckDamage(Collider2D other)
     {
         if (isDead)
             return;
@@ -172,13 +187,18 @@ public class PlayerHealth : MonoBehaviour
             playerShield.IsShieldActive)
             return;
 
-        if (collision.gameObject.GetComponent<EnemyMovement>() != null)
+        EnemyMovement enemy =
+            other.GetComponentInParent<EnemyMovement>();
+
+        if (enemy == null || !enemy.enabled)
+            return;
+
+        // İki collider aynı anda temas etse bile
+        // yalnızca cooldown süresine göre hasar al.
+        if (Time.time >= nextDamageTime)
         {
-            if (Time.time >= nextDamageTime)
-            {
-                TakeDamage(enemyDamage);
-                nextDamageTime = Time.time + damageCooldown;
-            }
+            TakeDamage(enemyDamage);
+            nextDamageTime = Time.time + damageCooldown;
         }
     }
 
@@ -192,7 +212,9 @@ public class PlayerHealth : MonoBehaviour
             playerShield.IsShieldActive)
             return;
 
-        currentHealth = Mathf.Max(0, currentHealth - damage);
+        currentHealth = Mathf.Max(
+            0, currentHealth - damage
+        );
 
         healthBar.value = currentHealth;
 
@@ -205,14 +227,17 @@ public class PlayerHealth : MonoBehaviour
             if (flashCoroutine != null)
                 StopCoroutine(flashCoroutine);
 
-            flashCoroutine = StartCoroutine(DamageFlash());
+            flashCoroutine =
+                StartCoroutine(DamageFlash());
         }
     }
 
     // BOND HEALING
+
     public void Heal(int amount)
     {
-        if (isDead || currentHealth >= maxHealth || amount <= 0)
+        if (isDead || currentHealth >= maxHealth ||
+            amount <= 0)
             return;
 
         int previousHealth = currentHealth;
@@ -221,20 +246,22 @@ public class PlayerHealth : MonoBehaviour
             maxHealth, currentHealth + amount
         );
 
-        int actualHeal = currentHealth - previousHealth;
+        int actualHeal =
+            currentHealth - previousHealth;
 
         healthBar.value = currentHealth;
 
-        // Yeşil renk efektini başlat.
-        healFlashUntil = Time.time + healFlashDuration;
+        // Yeşil renk efekti.
+        healFlashUntil =
+            Time.time + healFlashDuration;
 
-        // İyileşme parçacıklarını başlat.
+        // İyileşme parçacıkları.
         if (healEffect != null)
         {
             healEffect.Play();
         }
 
-        // Yükselen iyileşme yazısını oluştur.
+        // Yükselen iyileşme yazısı.
         if (healTextPrefab != null && actualHeal > 0)
         {
             Vector3 textPosition =
@@ -250,6 +277,8 @@ public class PlayerHealth : MonoBehaviour
             floatingText.Initialize(actualHeal);
         }
     }
+
+    // HASAR RENK EFEKTİ
 
     private IEnumerator DamageFlash()
     {
@@ -273,13 +302,15 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+    // ÖLÜM SİSTEMİ
+
     private void Die()
     {
         isDead = true;
 
-        // İyileşme efektini durdur.
         healFlashUntil = 0f;
 
+        // İyileşme efektini durdur.
         if (healEffect != null)
         {
             healEffect.Stop(
@@ -306,7 +337,7 @@ public class PlayerHealth : MonoBehaviour
             sprite.color = color;
         }
 
-        // Karakterin üzerinden geçilebilsin.
+        // Ölen karakterin üzerinden geçilebilsin.
         foreach (Collider2D col in
                  GetComponentsInChildren<Collider2D>())
         {
