@@ -10,25 +10,33 @@ public class PlayerShooting : MonoBehaviour
 
     public GameObject bulletPrefab;
     public MagneticBond magneticBond;
-
     public ParticleSystem shootEffect;
 
     public float spawnOffset = 0.65f;
 
-    // Rapid Fire
+    // AIM SİSTEMİ
+    public Transform aimPivot;
+
+    private PlayerAimDirection aimDirection;
+
+    // RAPID FIRE
     public float rapidFireDuration = 5f;
     public float rapidFireInterval = 0.1f;
 
     public bool isRapidFireActive;
 
-    // Rapid Fire görsel efektleri
     public ParticleSystem rapidFireEffect;
     public ParticleSystem rapidFirePickupEffect;
 
     private float rapidFireEndTime;
     private float nextShotTime;
 
-    private Vector2 lastDirection = Vector2.up;
+    private Vector2 lastDirection = Vector2.down;
+
+    private void Awake()
+    {
+        aimDirection = GetComponent<PlayerAimDirection>();
+    }
 
     private void OnEnable()
     {
@@ -38,31 +46,36 @@ public class PlayerShooting : MonoBehaviour
     private void OnDisable()
     {
         shootAction.action.Disable();
-
         StopRapidFire();
+    }
+
+    private void Start()
+    {
+        UpdateAim();
     }
 
     private void Update()
     {
-        Vector2 movement =
-            moveAction.action.ReadValue<Vector2>();
-
-        if (movement != Vector2.zero)
-        {
-            lastDirection = movement.normalized;
-        }
-
-        // Rapid Fire süresini kontrol et.
         if (isRapidFireActive &&
             Time.time >= rapidFireEndTime)
         {
             StopRapidFire();
         }
 
-        // Birleşme sırasında ateş edilemez.
-        if (magneticBond.isLocked)
+        // Ortak bakış yönünü kullan.
+        if (aimDirection != null)
+        {
+            lastDirection = aimDirection.CurrentDirection;
+        }
+
+        UpdateAim();
+
+        // Birleşirken ateş etme.
+        if (magneticBond != null &&
+            magneticBond.isLocked)
             return;
 
+        // Rapid Fire
         if (isRapidFireActive)
         {
             if (shootAction.action.IsPressed() &&
@@ -74,6 +87,8 @@ public class PlayerShooting : MonoBehaviour
                     Time.time + rapidFireInterval;
             }
         }
+
+        // Normal ateş
         else
         {
             if (shootAction.action.WasPressedThisFrame())
@@ -81,6 +96,20 @@ public class PlayerShooting : MonoBehaviour
                 Shoot();
             }
         }
+    }
+
+    private void UpdateAim()
+    {
+        if (aimPivot == null)
+            return;
+
+        float angle = Mathf.Atan2(
+            lastDirection.y,
+            lastDirection.x
+        ) * Mathf.Rad2Deg;
+
+        aimPivot.rotation =
+            Quaternion.Euler(0f, 0f, angle);
     }
 
     public void ActivateRapidFire()
@@ -92,7 +121,6 @@ public class PlayerShooting : MonoBehaviour
 
         nextShotTime = Time.time;
 
-        // Toplama patlamasını çalıştır.
         if (rapidFirePickupEffect != null)
         {
             rapidFirePickupEffect.Stop(
@@ -103,7 +131,6 @@ public class PlayerShooting : MonoBehaviour
             rapidFirePickupEffect.Play();
         }
 
-        // Sürekli turuncu enerji efektini başlat.
         if (rapidFireEffect != null &&
             !rapidFireEffect.isEmitting)
         {
@@ -116,7 +143,6 @@ public class PlayerShooting : MonoBehaviour
         isRapidFireActive = false;
         rapidFireEndTime = 0f;
 
-        // Sürekli enerji efektini durdur.
         if (rapidFireEffect != null)
         {
             rapidFireEffect.Stop(
@@ -143,7 +169,6 @@ public class PlayerShooting : MonoBehaviour
             playerID
         );
 
-        // Ateş etme efekti.
         if (shootEffect != null)
         {
             shootEffect.transform.position =

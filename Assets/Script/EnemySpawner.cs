@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class EnemySpawner : MonoBehaviour
@@ -10,57 +11,110 @@ public class EnemySpawner : MonoBehaviour
     public Transform player1;
     public Transform player2;
 
-    public float spawnInterval = 4f;
-    public float difficultyInterval = 30f;
-    public float difficultyMultiplier = 0.8f;
-    public float minimumSpawnInterval = 0.15f;
+    [Header("Wave Settings")]
 
-    private float timer;
-    private float difficultyTimer;
+    public int currentWave = 1;
 
-    private void Update()
+    public float waveDuration = 30f;
+    public float breakDuration = 5f;
+
+    [Header("Spawn Settings")]
+
+    public float spawnInterval = 1.2f;
+    public float minimumSpawnInterval = 0.3f;
+
+    [Header("Enemy Speed")]
+
+    public float startEnemySpeed = 2f;
+    public float maximumEnemySpeed = 3f;
+    public float speedIncrease = 0.2f;
+
+    public bool isBreak;
+
+    private void Start()
     {
-        timer += Time.deltaTime;
-        difficultyTimer += Time.deltaTime;
+        currentWave = 1;
 
-        if (difficultyTimer >= difficultyInterval)
+        StartCoroutine(WaveSystem());
+    }
+
+    private IEnumerator WaveSystem()
+    {
+        while (true)
         {
-            spawnInterval = Mathf.Max(
+            isBreak = false;
+
+            float waveEndTime =
+                Time.time + waveDuration;
+
+            float currentInterval = Mathf.Max(
                 minimumSpawnInterval,
-                spawnInterval * difficultyMultiplier
+                spawnInterval -
+                Mathf.Min(currentWave - 1, 3) * 0.2f -
+                Mathf.Max(currentWave - 4, 0) * 0.1f
             );
 
-            difficultyTimer = 0f;
-        }
+            float currentSpeed = Mathf.Min(
+                maximumEnemySpeed,
+                startEnemySpeed +
+                (currentWave - 1) * speedIncrease
+            );
 
-        if (timer >= spawnInterval)
-        {
-            SpawnEnemy();
-            timer = 0f;
+            Debug.Log("WAVE " + currentWave);
+
+            while (Time.time < waveEndTime)
+            {
+                SpawnEnemy(currentSpeed);
+
+                float remainingTime =
+                    waveEndTime - Time.time;
+
+                if (remainingTime > 0f)
+                {
+                    yield return new WaitForSeconds(
+                        Mathf.Min(currentInterval, remainingTime)
+                    );
+                }
+            }
+
+            // Dalgalar arasında yeni iskelet doğmaz.
+            isBreak = true;
+
+            yield return new WaitForSeconds(breakDuration);
+
+            currentWave++;
         }
     }
 
-    private void SpawnEnemy()
+    private void SpawnEnemy(float enemySpeed)
     {
-        int randomIndex = Random.Range(
-            0, spawnPoints.Length
-        );
+        if (enemyPrefab == null || spawnPoints.Length == 0)
+            return;
 
-        Transform spawnPoint = spawnPoints[randomIndex];
+        int randomIndex =
+            Random.Range(0, spawnPoints.Length);
+
+        if (randomIndex >= exitPoints.Length)
+            return;
 
         GameObject enemy = Instantiate(
             enemyPrefab,
-            spawnPoint.position,
+            spawnPoints[randomIndex].position,
             Quaternion.identity
         );
 
-        EnemyMovement enemyMovement =
+        EnemyMovement movement =
             enemy.GetComponent<EnemyMovement>();
 
-        enemyMovement.player1 = player1;
-        enemyMovement.player2 = player2;
+        if (movement != null)
+        {
+            movement.player1 = player1;
+            movement.player2 = player2;
 
-        enemyMovement.exitPoint =
-            exitPoints[randomIndex];
+            movement.exitPoint =
+                exitPoints[randomIndex];
+
+            movement.moveSpeed = enemySpeed;
+        }
     }
 }

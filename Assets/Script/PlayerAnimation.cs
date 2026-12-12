@@ -1,38 +1,28 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class PlayerAnimation : MonoBehaviour
 {
-    public InputActionReference moveAction;
-
     public Animator animator;
     public SpriteRenderer spriteRenderer;
 
-    public MagneticBond magneticBond;
-    public PlayerHealth playerHealth;
-
-    private Vector2 lastDirection = Vector2.down;
+    private PlayerAimDirection aimDirection;
 
     private string currentAnimation;
 
+    private void Awake()
+    {
+        aimDirection = GetComponent<PlayerAimDirection>();
+    }
+
     private void Update()
     {
-        Vector2 movement =
-            moveAction.action.ReadValue<Vector2>();
+        if (aimDirection == null)
+            return;
 
-        bool isMoving = movement.sqrMagnitude > 0.01f;
+        Vector2 lastDirection =
+            aimDirection.CurrentDirection;
 
-        // Birleşirken yürüme animasyonunu durdur.
-        if (magneticBond != null && magneticBond.isLocked)
-            isMoving = false;
-
-        // Ölen karakter yürümesin.
-        if (playerHealth != null && playerHealth.isDead)
-            isMoving = false;
-
-        // Son hareket yönünü kaydet.
-        if (isMoving)
-            lastDirection = movement.normalized;
+        bool isMoving = aimDirection.IsMoving;
 
         string direction;
 
@@ -69,18 +59,17 @@ public class PlayerAnimation : MonoBehaviour
             direction = "Front";
         }
 
-        // Sol tarafa bakarken görseli aynala.
+        // Sol yönleri aynala.
         spriteRenderer.flipX =
             horizontal && lastDirection.x < 0;
 
-        // Yürüme veya durma animasyonunu seç.
         string animationName =
             (isMoving ? "Walk" : "Idle") + direction;
 
-        // Aynı animasyonu sürekli baştan başlatma.
         if (currentAnimation != animationName)
         {
-            animator.Play(animationName);
+            animator.Play(animationName, 0, 0f);
+
             currentAnimation = animationName;
         }
     }
