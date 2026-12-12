@@ -14,6 +14,7 @@ public class MagneticBond : MonoBehaviour
     public float lockDuration = 1f;
     public float separationSpeed = 4f;
     public float separationDuration = 0.3f;
+    public bool IsSeparating => separationTimer > 0f;
 
     public bool isLocked;
 

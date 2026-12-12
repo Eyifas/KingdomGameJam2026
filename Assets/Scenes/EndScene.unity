@@ -1208,6 +1208,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7cbd98c65f9848f28171971b311ba5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneController
+  gameplaySceneName: GameScene
 --- !u!1 &1039651171
 GameObject:
   m_ObjectHideFlags: 0

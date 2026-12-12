@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -15,7 +16,26 @@ public class PlayerHealth : MonoBehaviour
 
     public bool isDead = false;
 
+    // Hasar efekti
+    public Color damageColor = Color.red;
+    public float flashDuration = 0.15f;
+
+    // Manyetik bağ efektleri
+    public MagneticBond magneticBond;
+
+    public Color lockColor = new Color(0.7f, 0.4f, 1f);
+    public Color separationColor = Color.white;
+    public float separationFlashDuration = 0.15f;
+
+    private SpriteRenderer[] sprites;
+    private Color[] originalColors;
+    private Coroutine flashCoroutine;
+
     private float nextDamageTime;
+
+    private bool wasSeparating;
+    private bool bondTintApplied;
+    private float separationFlashUntil;
 
     private void Awake()
     {
@@ -24,6 +44,71 @@ public class PlayerHealth : MonoBehaviour
 
         healthBar.maxValue = maxHealth;
         healthBar.value = currentHealth;
+
+        // Orijinal karakter renklerini sakla.
+        sprites = GetComponentsInChildren<SpriteRenderer>();
+        originalColors = new Color[sprites.Length];
+
+        for (int i = 0; i < sprites.Length; i++)
+        {
+            originalColors[i] = sprites[i].color;
+        }
+    }
+
+    private void LateUpdate()
+    {
+        if (isDead || magneticBond == null)
+            return;
+
+        bool separating = magneticBond.IsSeparating;
+
+        // Ayrılma anını kontrol et.
+        if (separating && !wasSeparating)
+        {
+            separationFlashUntil =
+                Time.time + separationFlashDuration;
+        }
+
+        wasSeparating = separating;
+
+        // Hasar efekti öncelikli.
+        if (flashCoroutine != null)
+            return;
+
+        // Birleşme sırasında mor renk.
+        if (otherPlayer != null &&
+            !otherPlayer.isDead &&
+            magneticBond.isLocked)
+        {
+            ApplyBondColor(lockColor);
+        }
+
+        // Ayrılma sırasında beyaz renk.
+        else if (otherPlayer != null &&
+                 !otherPlayer.isDead &&
+                 Time.time < separationFlashUntil)
+        {
+            ApplyBondColor(separationColor);
+        }
+
+        // Normal renge dön.
+        else if (bondTintApplied)
+        {
+            ResetColors();
+            bondTintApplied = false;
+        }
+    }
+
+    private void ApplyBondColor(Color color)
+    {
+        for (int i = 0; i < sprites.Length; i++)
+        {
+            Color tint = color;
+            tint.a = originalColors[i].a;
+            sprites[i].color = tint;
+        }
+
+        bondTintApplied = true;
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -64,11 +149,49 @@ public class PlayerHealth : MonoBehaviour
         {
             Die();
         }
+        else
+        {
+            if (flashCoroutine != null)
+                StopCoroutine(flashCoroutine);
+
+            flashCoroutine = StartCoroutine(DamageFlash());
+        }
+    }
+
+    private IEnumerator DamageFlash()
+    {
+        foreach (SpriteRenderer sprite in sprites)
+        {
+            sprite.color = damageColor;
+        }
+
+        yield return new WaitForSeconds(flashDuration);
+
+        ResetColors();
+
+        flashCoroutine = null;
+    }
+
+    private void ResetColors()
+    {
+        for (int i = 0; i < sprites.Length; i++)
+        {
+            sprites[i].color = originalColors[i];
+        }
     }
 
     private void Die()
     {
         isDead = true;
+
+        // Hasar efektini durdur.
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+            flashCoroutine = null;
+        }
+
+        ResetColors();
 
         // Karakteri silik hale getir.
         foreach (SpriteRenderer sprite in
@@ -88,6 +211,7 @@ public class PlayerHealth : MonoBehaviour
 
         // Fiziksel hareketi durdur.
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
+
         rb.linearVelocity = Vector2.zero;
         rb.angularVelocity = 0f;
         rb.bodyType = RigidbodyType2D.Kinematic;
@@ -105,15 +229,21 @@ public class PlayerHealth : MonoBehaviour
 
         Debug.Log(gameObject.name + " öldü!");
 
-        // İki oyuncu da öldüğünde sahneyi değiştir.
+        // İki oyuncu da öldüğünde sonuçları kaydet.
         if (otherPlayer.isDead)
-{
-    GameResults.player1Score = ScoreManager.Instance.player1Score;
-    GameResults.player2Score = ScoreManager.Instance.player2Score;
-    GameResults.survivalTime = ScoreManager.Instance.survivalTime;
+        {
+            GameResults.player1Score =
+                ScoreManager.Instance.player1Score;
 
-    Time.timeScale = 1f;
-    SceneManager.LoadScene("EndScene");
-}
+            GameResults.player2Score =
+                ScoreManager.Instance.player2Score;
+
+            GameResults.survivalTime =
+                ScoreManager.Instance.survivalTime;
+
+            Time.timeScale = 1f;
+
+            SceneManager.LoadScene("EndScene");
+        }
     }
 }
