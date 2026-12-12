@@ -14,9 +14,14 @@ public class MagneticBond : MonoBehaviour
     public float lockDuration = 1f;
     public float separationSpeed = 4f;
     public float separationDuration = 0.3f;
-    public bool IsSeparating => separationTimer > 0f;
 
     public bool isLocked;
+
+    // Bond Healing
+    public int healAmount = 5;
+    public float healDelay = 0.25f;
+
+    private bool hasHealedThisLock;
 
     private Collider2D collider1;
     private Collider2D collider2;
@@ -26,6 +31,8 @@ public class MagneticBond : MonoBehaviour
 
     private float lockTimer;
     private float separationTimer;
+
+    public bool IsSeparating => separationTimer > 0f;
 
     private Vector2 separationDirection;
 
@@ -45,8 +52,12 @@ public class MagneticBond : MonoBehaviour
         {
             isLocked = false;
             isInRange = false;
+
             lockTimer = 0f;
             separationTimer = 0f;
+
+            hasHealedThisLock = false;
+
             return;
         }
 
@@ -61,7 +72,23 @@ public class MagneticBond : MonoBehaviour
         {
             lockTimer -= Time.fixedDeltaTime;
 
-            if (lockTimer <= 0)
+            // Birleşmeden sonra geçen süre.
+            float elapsedTime =
+                lockDuration - lockTimer;
+
+            // 0.25 saniye sonra iyileştir.
+            if (!hasHealedThisLock &&
+                elapsedTime >= healDelay &&
+                lockTimer > 0f)
+            {
+                hasHealedThisLock = true;
+
+                health1.Heal(healAmount);
+                health2.Heal(healAmount);
+            }
+
+            // Birleşme süresi tamamlandı.
+            if (lockTimer <= 0f)
             {
                 isLocked = false;
                 separationTimer = separationDuration;
@@ -70,7 +97,7 @@ public class MagneticBond : MonoBehaviour
             return;
         }
 
-        if (separationTimer > 0)
+        if (separationTimer > 0f)
         {
             separationTimer -= Time.fixedDeltaTime;
             return;
@@ -83,6 +110,9 @@ public class MagneticBond : MonoBehaviour
         {
             isLocked = true;
             lockTimer = lockDuration;
+
+            // Yeni birleşmede iyileşmeye izin ver.
+            hasHealedThisLock = false;
 
             separationDirection =
                 ((Vector2)player2.position -

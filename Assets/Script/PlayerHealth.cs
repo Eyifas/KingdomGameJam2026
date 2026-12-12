@@ -20,6 +20,17 @@ public class PlayerHealth : MonoBehaviour
     public Color damageColor = Color.red;
     public float flashDuration = 0.15f;
 
+    // İyileşme efektleri
+    public ParticleSystem healEffect;
+    public Color healColor = Color.green;
+    public float healFlashDuration = 1f;
+
+    private float healFlashUntil;
+
+    // İyileşme yazısı
+    public FloatingHealText healTextPrefab;
+    public float healTextOffset = 0.8f;
+
     // Manyetik bağ efektleri
     public MagneticBond magneticBond;
 
@@ -45,7 +56,6 @@ public class PlayerHealth : MonoBehaviour
         healthBar.maxValue = maxHealth;
         healthBar.value = currentHealth;
 
-        // Orijinal karakter renklerini sakla.
         sprites = GetComponentsInChildren<SpriteRenderer>();
         originalColors = new Color[sprites.Length];
 
@@ -57,6 +67,22 @@ public class PlayerHealth : MonoBehaviour
 
     private void LateUpdate()
     {
+        // Ayrılınca veya ölünce iyileşme efektini durdur.
+        if (isDead || magneticBond == null ||
+            !magneticBond.isLocked ||
+            (otherPlayer != null && otherPlayer.isDead))
+        {
+            healFlashUntil = 0f;
+
+            if (healEffect != null && healEffect.isEmitting)
+            {
+                healEffect.Stop(
+                    true,
+                    ParticleSystemStopBehavior.StopEmitting
+                );
+            }
+        }
+
         if (isDead || magneticBond == null)
             return;
 
@@ -75,10 +101,19 @@ public class PlayerHealth : MonoBehaviour
         if (flashCoroutine != null)
             return;
 
-        // Birleşme sırasında mor renk.
+        // İyileşme başladığında yeşil renk.
         if (otherPlayer != null &&
             !otherPlayer.isDead &&
-            magneticBond.isLocked)
+            magneticBond.isLocked &&
+            Time.time < healFlashUntil)
+        {
+            ApplyBondColor(healColor);
+        }
+
+        // İyileşmeden önce mor renk.
+        else if (otherPlayer != null &&
+                 !otherPlayer.isDead &&
+                 magneticBond.isLocked)
         {
             ApplyBondColor(lockColor);
         }
@@ -91,7 +126,7 @@ public class PlayerHealth : MonoBehaviour
             ApplyBondColor(separationColor);
         }
 
-        // Normal renge dön.
+        // Orijinal renge dön.
         else if (bondTintApplied)
         {
             ResetColors();
@@ -158,6 +193,50 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+    // BOND HEALING
+    public void Heal(int amount)
+    {
+        if (isDead || currentHealth >= maxHealth || amount <= 0)
+            return;
+
+        // Önceki can miktarını sakla.
+        int previousHealth = currentHealth;
+
+        currentHealth = Mathf.Min(
+            maxHealth, currentHealth + amount
+        );
+
+        // Gerçek kazanılan can miktarını hesapla.
+        int actualHeal = currentHealth - previousHealth;
+
+        healthBar.value = currentHealth;
+
+        // Yeşil renk efektini başlat.
+        healFlashUntil = Time.time + healFlashDuration;
+
+        // İyileşme parçacıklarını başlat.
+        if (healEffect != null)
+        {
+            healEffect.Play();
+        }
+
+        // Yükselen iyileşme yazısını oluştur.
+        if (healTextPrefab != null && actualHeal > 0)
+        {
+            Vector3 textPosition =
+                transform.position +
+                Vector3.up * healTextOffset;
+
+            FloatingHealText floatingText = Instantiate(
+                healTextPrefab,
+                textPosition,
+                Quaternion.identity
+            );
+
+            floatingText.Initialize(actualHeal);
+        }
+    }
+
     private IEnumerator DamageFlash()
     {
         foreach (SpriteRenderer sprite in sprites)
@@ -183,6 +262,17 @@ public class PlayerHealth : MonoBehaviour
     private void Die()
     {
         isDead = true;
+
+        // İyileşme efektini durdur.
+        healFlashUntil = 0f;
+
+        if (healEffect != null)
+        {
+            healEffect.Stop(
+                true,
+                ParticleSystemStopBehavior.StopEmitting
+            );
+        }
 
         // Hasar efektini durdur.
         if (flashCoroutine != null)
