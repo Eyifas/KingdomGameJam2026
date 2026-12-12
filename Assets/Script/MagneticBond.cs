@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 [DefaultExecutionOrder(-100)]
 public class MagneticBond : MonoBehaviour
@@ -17,9 +18,16 @@ public class MagneticBond : MonoBehaviour
 
     public bool isLocked;
 
-    // Bond Healing
+    // BOND HEALING
     public int healAmount = 5;
     public float healDelay = 0.25f;
+
+    // BOND KNOCKBACK
+    [Header("Bond Knockback")]
+
+    public float knockbackRadius = 2.5f;
+    public float knockbackSpeed = 5f;
+    public float knockbackDuration = 0.3f;
 
     private bool hasHealedThisLock;
 
@@ -72,11 +80,10 @@ public class MagneticBond : MonoBehaviour
         {
             lockTimer -= Time.fixedDeltaTime;
 
-            // Birleşmeden sonra geçen süre.
             float elapsedTime =
                 lockDuration - lockTimer;
 
-            // 0.25 saniye sonra iyileştir.
+            // Birleşme sırasında iyileştir.
             if (!hasHealedThisLock &&
                 elapsedTime >= healDelay &&
                 lockTimer > 0f)
@@ -92,6 +99,9 @@ public class MagneticBond : MonoBehaviour
             {
                 isLocked = false;
                 separationTimer = separationDuration;
+
+                // Ayrılma anında iskeletleri savur.
+                KnockbackEnemies();
             }
 
             return;
@@ -111,7 +121,6 @@ public class MagneticBond : MonoBehaviour
             isLocked = true;
             lockTimer = lockDuration;
 
-            // Yeni birleşmede iyileşmeye izin ver.
             hasHealedThisLock = false;
 
             separationDirection =
@@ -120,6 +129,44 @@ public class MagneticBond : MonoBehaviour
 
             if (separationDirection == Vector2.zero)
                 separationDirection = Vector2.right;
+        }
+    }
+
+    // YAKINDAKİ İSKELETLERİ SAVUR
+    private void KnockbackEnemies()
+    {
+        // İki oyuncunun birleştiği merkez.
+        Vector2 center =
+            ((Vector2)player1.position +
+             (Vector2)player2.position) / 2f;
+
+        Collider2D[] nearbyObjects =
+            Physics2D.OverlapCircleAll(
+                center,
+                knockbackRadius
+            );
+
+        // İki collider yüzünden aynı iskeleti
+        // birden fazla kez savurmayı engelle.
+        HashSet<EnemyMovement> affectedEnemies =
+            new HashSet<EnemyMovement>();
+
+        foreach (Collider2D nearby in nearbyObjects)
+        {
+            EnemyMovement enemy =
+                nearby.GetComponentInParent<EnemyMovement>();
+
+            if (enemy == null || !enemy.enabled)
+                continue;
+
+            if (!affectedEnemies.Add(enemy))
+                continue;
+
+            enemy.ApplyKnockback(
+                center,
+                knockbackSpeed,
+                knockbackDuration
+            );
         }
     }
 
@@ -132,7 +179,7 @@ public class MagneticBond : MonoBehaviour
         if (isLocked)
             return Vector2.zero;
 
-        if (separationTimer > 0)
+        if (separationTimer > 0f)
         {
             return player == player1
                 ? -separationDirection * separationSpeed

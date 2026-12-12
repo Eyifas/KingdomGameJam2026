@@ -14,6 +14,10 @@ public class EnemyMovement : MonoBehaviour
     private PlayerHealth health1;
     private PlayerHealth health2;
 
+    // BOND KNOCKBACK
+    private float knockbackTimer;
+    private Vector2 knockbackVelocity;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -33,6 +37,16 @@ public class EnemyMovement : MonoBehaviour
         if (!p1Alive && !p2Alive)
         {
             rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
+        // Savrulurken oyuncuyu takip etme.
+        if (knockbackTimer > 0f)
+        {
+            knockbackTimer -= Time.fixedDeltaTime;
+
+            rb.linearVelocity = knockbackVelocity;
+
             return;
         }
 
@@ -85,5 +99,30 @@ public class EnemyMovement : MonoBehaviour
 
         rb.linearVelocity =
             targetDirection * moveSpeed;
+    }
+
+    // İskeleti geriye doğru savur.
+    public void ApplyKnockback(
+        Vector2 origin,
+        float speed,
+        float duration)
+    {
+        if (!enabled)
+            return;
+
+        Vector2 direction =
+            rb.position - origin;
+
+        if (direction.sqrMagnitude < 0.001f)
+        {
+            direction = Vector2.right;
+        }
+
+        knockbackVelocity =
+            direction.normalized * speed;
+
+        knockbackTimer = duration;
+
+        rb.linearVelocity = knockbackVelocity;
     }
 }

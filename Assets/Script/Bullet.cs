@@ -5,45 +5,39 @@ public class Bullet : MonoBehaviour
     public float speed = 10f;
     public float lifeTime = 3f;
 
-    public int ownerID;
-
-    private Rigidbody2D rb;
+    private int ownerID;
     private bool hasHit;
+
+    private void Start()
+    {
+        Destroy(gameObject, lifeTime);
+    }
 
     public void Initialize(Vector2 direction, int playerID)
     {
-        rb = GetComponent<Rigidbody2D>();
-
         ownerID = playerID;
 
-        rb.linearVelocity = direction.normalized * speed;
+        Rigidbody2D rb = GetComponent<Rigidbody2D>();
 
-        Destroy(gameObject, lifeTime);
+        rb.linearVelocity = direction.normalized * speed;
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        EnemyMovement enemy =
-            other.GetComponent<EnemyMovement>();
-
-        if (enemy == null || !enemy.enabled || hasHit)
+        if (hasHit)
             return;
 
-        hasHit = true;
-        enemy.enabled = false;
+        EnemyDeath enemy =
+            other.GetComponentInParent<EnemyDeath>();
 
-        ScoreManager.Instance.AddKill(ownerID);
+        if (enemy == null)
+            return;
 
-        // Power-up düşürme sistemi
-        EnemyPowerUpDrop powerUpDrop =
-            other.GetComponent<EnemyPowerUpDrop>();
-
-        if (powerUpDrop != null)
+        if (enemy.Die(ownerID))
         {
-            powerUpDrop.TryDrop();
-        }
+            hasHit = true;
 
-        Destroy(other.gameObject);
-        Destroy(gameObject);
+            Destroy(gameObject);
+        }
     }
 }

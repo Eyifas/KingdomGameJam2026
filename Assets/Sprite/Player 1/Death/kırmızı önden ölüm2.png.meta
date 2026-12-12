@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 2cc47cf4fea574f63a96d74cb370a203
+guid: c67d15e2fe32d4d71a3c0b8a5df0cb16
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1681072411639986581
-    second: "mavi \xF6nden \xF6l\xFCm2_0"
+      213: -688532338484387029
+    second: "k\u0131rm\u0131z\u0131 \xF6nden \xF6l\xFCm2_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -77,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -115,7 +115,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "mavi \xF6nden \xF6l\xFCm2_0"
+      name: "k\u0131rm\u0131z\u0131 \xF6nden \xF6l\xFCm2_0"
       rect:
         serializedVersion: 2
         x: 45
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b664d7e5c81aba8e0800000000000000
-      internalID: -1681072411639986581
+      spriteID: b23e4447c77d176f0800000000000000
+      internalID: -688532338484387029
       vertices: []
       indices: 
       edges: []
@@ -140,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "mavi \xF6nden \xF6l\xFCm2_0": -1681072411639986581
+      "k\u0131rm\u0131z\u0131 \xF6nden \xF6l\xFCm2_0": -688532338484387029
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

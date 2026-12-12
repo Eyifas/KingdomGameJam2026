@@ -28,7 +28,7 @@ public class ShockwavePowerUp : MonoBehaviour
 
         isCollected = true;
 
-        // Küçük toplama patlaması
+        // Toplama patlaması
         if (shockwavePickupEffect != null)
         {
             Instantiate(
@@ -48,7 +48,6 @@ public class ShockwavePowerUp : MonoBehaviour
             );
         }
 
-        // Yakındaki düşmanları bul.
         Collider2D[] nearbyObjects =
             Physics2D.OverlapCircleAll(
                 player.transform.position,
@@ -57,25 +56,13 @@ public class ShockwavePowerUp : MonoBehaviour
 
         foreach (Collider2D nearby in nearbyObjects)
         {
-            EnemyMovement enemy =
-                nearby.GetComponentInParent<EnemyMovement>();
+            EnemyDeath enemy =
+                nearby.GetComponentInParent<EnemyDeath>();
 
-            if (enemy == null || !enemy.enabled)
+            if (enemy == null)
                 continue;
 
-            enemy.enabled = false;
-
-            // Skoru doğru oyuncuya ver.
-            ScoreManager.Instance.AddKill(shooting.playerID);
-
-            // Power-up düşürme sistemi
-            EnemyPowerUpDrop drop =
-                enemy.GetComponent<EnemyPowerUpDrop>();
-
-            if (drop != null)
-                drop.TryDrop();
-
-            Destroy(enemy.gameObject);
+            enemy.Die(shooting.playerID);
         }
 
         Destroy(gameObject);

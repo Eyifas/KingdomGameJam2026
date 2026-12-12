@@ -16,39 +16,55 @@ public class PlayerHealth : MonoBehaviour
 
     public bool isDead = false;
 
-    // Shield sistemi
     private PlayerShield playerShield;
+    private PlayerAimDirection aimDirection;
 
-    // Hasar efekti
+    // ÖLÜM GÖRSELLERİ
+    [Header("Death Visuals")]
+
+    public GameObject aliveVisual;
+    public GameObject deadVisual;
+    public GameObject aimPivot;
+
+    public Sprite deathFront;
+    public Sprite deathBack;
+    public Sprite deathSide;
+    public Sprite deathDiagonalFront;
+    public Sprite deathDiagonalBack;
+
+    // HASAR EFEKTİ
     public Color damageColor = Color.red;
     public float flashDuration = 0.15f;
 
-    // İyileşme efektleri
+    // İYİLEŞME EFEKTİ
     public ParticleSystem healEffect;
     public Color healColor = Color.green;
     public float healFlashDuration = 1f;
 
     private float healFlashUntil;
 
-    // İyileşme yazısı
     public FloatingHealText healTextPrefab;
     public float healTextOffset = 0.8f;
 
-    // Manyetik bağ efektleri
+    // MANYETİK BAĞ
     public MagneticBond magneticBond;
 
-    public Color lockColor = new Color(0.7f, 0.4f, 1f);
+    public Color lockColor =
+        new Color(0.7f, 0.4f, 1f);
+
     public Color separationColor = Color.white;
     public float separationFlashDuration = 0.15f;
 
     private SpriteRenderer[] sprites;
     private Color[] originalColors;
+
     private Coroutine flashCoroutine;
 
     private float nextDamageTime;
 
     private bool wasSeparating;
     private bool bondTintApplied;
+
     private float separationFlashUntil;
 
     private void Awake()
@@ -57,22 +73,29 @@ public class PlayerHealth : MonoBehaviour
         isDead = false;
 
         playerShield = GetComponent<PlayerShield>();
+        aimDirection = GetComponent<PlayerAimDirection>();
 
         healthBar.maxValue = maxHealth;
         healthBar.value = currentHealth;
 
-        sprites = GetComponentsInChildren<SpriteRenderer>();
+        // Sadece yaşayan karakterin renklerini yönet.
+        sprites = aliveVisual != null
+            ? aliveVisual.GetComponentsInChildren<SpriteRenderer>()
+            : GetComponentsInChildren<SpriteRenderer>();
+
         originalColors = new Color[sprites.Length];
 
         for (int i = 0; i < sprites.Length; i++)
         {
             originalColors[i] = sprites[i].color;
         }
+
+        if (deadVisual != null)
+            deadVisual.SetActive(false);
     }
 
     private void LateUpdate()
     {
-        // Ayrılınca veya ölünce iyileşme efektini durdur.
         if (isDead || magneticBond == null ||
             !magneticBond.isLocked ||
             (otherPlayer != null && otherPlayer.isDead))
@@ -93,7 +116,6 @@ public class PlayerHealth : MonoBehaviour
 
         bool separating = magneticBond.IsSeparating;
 
-        // Ayrılma anını kontrol et.
         if (separating && !wasSeparating)
         {
             separationFlashUntil =
@@ -102,11 +124,9 @@ public class PlayerHealth : MonoBehaviour
 
         wasSeparating = separating;
 
-        // Hasar efekti öncelikli.
         if (flashCoroutine != null)
             return;
 
-        // İyileşme sırasında yeşil renk.
         if (otherPlayer != null &&
             !otherPlayer.isDead &&
             magneticBond.isLocked &&
@@ -114,24 +134,18 @@ public class PlayerHealth : MonoBehaviour
         {
             ApplyBondColor(healColor);
         }
-
-        // Birleşme sırasında mor renk.
         else if (otherPlayer != null &&
                  !otherPlayer.isDead &&
                  magneticBond.isLocked)
         {
             ApplyBondColor(lockColor);
         }
-
-        // Ayrılma sırasında beyaz renk.
         else if (otherPlayer != null &&
                  !otherPlayer.isDead &&
                  Time.time < separationFlashUntil)
         {
             ApplyBondColor(separationColor);
         }
-
-        // Orijinal renge dön.
         else if (bondTintApplied)
         {
             ResetColors();
@@ -151,7 +165,7 @@ public class PlayerHealth : MonoBehaviour
         bondTintApplied = true;
     }
 
-    // FİZİKSEL COLLIDER
+    // COLLIDER SİSTEMİ
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
@@ -163,8 +177,6 @@ public class PlayerHealth : MonoBehaviour
         CheckDamage(collision.collider);
     }
 
-    // VÜCUT HASAR COLLIDER'I
-
     private void OnTriggerEnter2D(Collider2D other)
     {
         CheckDamage(other);
@@ -175,14 +187,11 @@ public class PlayerHealth : MonoBehaviour
         CheckDamage(other);
     }
 
-    // HASAR KONTROLÜ
-
     private void CheckDamage(Collider2D other)
     {
         if (isDead)
             return;
 
-        // Kalkan aktifken hasar alma.
         if (playerShield != null &&
             playerShield.IsShieldActive)
             return;
@@ -193,8 +202,6 @@ public class PlayerHealth : MonoBehaviour
         if (enemy == null || !enemy.enabled)
             return;
 
-        // İki collider aynı anda temas etse bile
-        // yalnızca cooldown süresine göre hasar al.
         if (Time.time >= nextDamageTime)
         {
             TakeDamage(enemyDamage);
@@ -207,7 +214,6 @@ public class PlayerHealth : MonoBehaviour
         if (isDead)
             return;
 
-        // Kalkan aktifken bütün hasarları engelle.
         if (playerShield != null &&
             playerShield.IsShieldActive)
             return;
@@ -251,17 +257,12 @@ public class PlayerHealth : MonoBehaviour
 
         healthBar.value = currentHealth;
 
-        // Yeşil renk efekti.
         healFlashUntil =
             Time.time + healFlashDuration;
 
-        // İyileşme parçacıkları.
         if (healEffect != null)
-        {
             healEffect.Play();
-        }
 
-        // Yükselen iyileşme yazısı.
         if (healTextPrefab != null && actualHeal > 0)
         {
             Vector3 textPosition =
@@ -278,13 +279,13 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-    // HASAR RENK EFEKTİ
-
     private IEnumerator DamageFlash()
     {
-        foreach (SpriteRenderer sprite in sprites)
+        for (int i = 0; i < sprites.Length; i++)
         {
-            sprite.color = damageColor;
+            Color tint = damageColor;
+            tint.a = originalColors[i].a;
+            sprites[i].color = tint;
         }
 
         yield return new WaitForSeconds(flashDuration);
@@ -302,24 +303,80 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
+    // SEKİZ YÖNLÜ ÖLÜM GÖRSELİ
+
+    private void ShowDeathVisual()
+    {
+        if (deadVisual == null)
+            return;
+
+        Vector2 direction = aimDirection != null
+            ? aimDirection.CurrentDirection
+            : Vector2.down;
+
+        SpriteRenderer deadRenderer =
+            deadVisual.GetComponentInChildren<SpriteRenderer>(true);
+
+        if (deadRenderer == null)
+            return;
+
+        bool horizontal =
+            Mathf.Abs(direction.x) > 0.1f;
+
+        bool vertical =
+            Mathf.Abs(direction.y) > 0.1f;
+
+        Sprite selectedSprite;
+
+        if (horizontal && vertical)
+        {
+            selectedSprite = direction.y > 0
+                ? deathDiagonalBack
+                : deathDiagonalFront;
+        }
+        else if (horizontal)
+        {
+            selectedSprite = deathSide;
+        }
+        else if (direction.y > 0)
+        {
+            selectedSprite = deathBack;
+        }
+        else
+        {
+            selectedSprite = deathFront;
+        }
+
+        if (selectedSprite != null)
+            deadRenderer.sprite = selectedSprite;
+
+        deadRenderer.flipX =
+            horizontal && direction.x < 0;
+
+        deadRenderer.color = Color.white;
+
+        deadVisual.SetActive(true);
+    }
+
     // ÖLÜM SİSTEMİ
 
     private void Die()
     {
+        if (isDead)
+            return;
+
         isDead = true;
 
         healFlashUntil = 0f;
 
-        // İyileşme efektini durdur.
         if (healEffect != null)
         {
             healEffect.Stop(
                 true,
-                ParticleSystemStopBehavior.StopEmitting
+                ParticleSystemStopBehavior.StopEmittingAndClear
             );
         }
 
-        // Hasar efektini durdur.
         if (flashCoroutine != null)
         {
             StopCoroutine(flashCoroutine);
@@ -328,44 +385,50 @@ public class PlayerHealth : MonoBehaviour
 
         ResetColors();
 
-        // Karakteri silik hale getir.
-        foreach (SpriteRenderer sprite in
-                 GetComponentsInChildren<SpriteRenderer>())
-        {
-            Color color = sprite.color;
-            color.a = 0.35f;
-            sprite.color = color;
-        }
+        // Ölüm görselini göster.
+        ShowDeathVisual();
 
-        // Ölen karakterin üzerinden geçilebilsin.
+        // Yaşayan karakteri gizle.
+        if (aliveVisual != null)
+            aliveVisual.SetActive(false);
+
+        // Nişangâhı gizle.
+        if (aimPivot != null)
+            aimPivot.SetActive(false);
+
+        // Fiziksel çarpışmayı kaldır.
         foreach (Collider2D col in
                  GetComponentsInChildren<Collider2D>())
         {
             col.isTrigger = true;
         }
 
-        // Fiziksel hareketi durdur.
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
 
         rb.linearVelocity = Vector2.zero;
         rb.angularVelocity = 0f;
+
         rb.bodyType = RigidbodyType2D.Kinematic;
 
-        // Hareket sistemini kapat.
+        // Hareketi kapat.
         if (GetComponent<Player1Movement>() != null)
             GetComponent<Player1Movement>().enabled = false;
 
         if (GetComponent<Player2Movement>() != null)
             GetComponent<Player2Movement>().enabled = false;
 
-        // Ateş etme sistemini kapat.
+        // Ateş etmeyi kapat.
         if (GetComponent<PlayerShooting>() != null)
             GetComponent<PlayerShooting>().enabled = false;
 
+        // Animasyon kontrolünü kapat.
+        if (GetComponent<PlayerAnimation>() != null)
+            GetComponent<PlayerAnimation>().enabled = false;
+
         Debug.Log(gameObject.name + " öldü!");
 
-        // İki oyuncu da öldüğünde sonuçları kaydet.
-        if (otherPlayer.isDead)
+        // İki oyuncu da ölürse oyun biter.
+        if (otherPlayer != null && otherPlayer.isDead)
         {
             GameResults.player1Score =
                 ScoreManager.Instance.player1Score;

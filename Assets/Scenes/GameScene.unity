@@ -20525,9 +20525,9 @@ MonoBehaviour:
   currentWave: 1
   waveDuration: 30
   breakDuration: 2
-  spawnInterval: 1.4
+  spawnInterval: 1
   minimumSpawnInterval: 0.3
-  startEnemySpeed: 1.8
+  startEnemySpeed: 1.5
   maximumEnemySpeed: 3
   speedIncrease: 0.2
   isBreak: 0

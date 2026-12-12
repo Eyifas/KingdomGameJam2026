@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd30079461f7a4add95cd48221002590, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShockwavePowerUp
-  shockwaveRadius: 3.5
+  shockwaveRadius: 6.5
   shockwaveEffect: {fileID: 103796195983880125, guid: c25142c864886493e90da270967f5fb4, type: 3}
   shockwavePickupEffect: {fileID: 5298202692110484101, guid: e6e1693b44d7349158b2290de76cc103, type: 3}
 --- !u!58 &-1587357266762197924
