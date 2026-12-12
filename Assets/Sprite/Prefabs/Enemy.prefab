@@ -109,7 +109,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyPowerUpDrop
   rapidFirePrefab: {fileID: 9115938342728491286, guid: 6ba9e750b2d6e4292b2f2b283df171e9, type: 3}
-  dropChance: 0.1
+  shieldPrefab: {fileID: 646239154505528777, guid: 20da3353f14344de58f1a42de2fe5b96, type: 3}
+  dropChance: 1
   powerUpLifeTime: 5
   maxActivePowerUps: 2
 --- !u!114 &6300182853359688096

@@ -4,6 +4,7 @@ using System.Collections.Generic;
 public class EnemyPowerUpDrop : MonoBehaviour
 {
     public GameObject rapidFirePrefab;
+    public GameObject shieldPrefab;
 
     [Range(0f, 1f)]
     public float dropChance = 0.1f;
@@ -16,21 +17,33 @@ public class EnemyPowerUpDrop : MonoBehaviour
 
     public void TryDrop()
     {
-        // Kaybolan veya toplanan power-up'ları listeden çıkar.
+        // Toplanan veya kaybolan power-up'ları çıkar.
         activePowerUps.RemoveAll(item => item == null);
 
         if (activePowerUps.Count >= maxActivePowerUps)
             return;
 
-        if (rapidFirePrefab == null)
-            return;
-
         if (Random.value >= dropChance)
             return;
 
-        // İskeletin öldüğü yerde power-up oluştur.
+        // Rastgele power-up seç.
+        GameObject selectedPrefab;
+
+        if (Random.value < 0.5f)
+        {
+            selectedPrefab = rapidFirePrefab;
+        }
+        else
+        {
+            selectedPrefab = shieldPrefab;
+        }
+
+        if (selectedPrefab == null)
+            return;
+
+        // İskeletin öldüğü yerde oluştur.
         GameObject powerUp = Instantiate(
-            rapidFirePrefab,
+            selectedPrefab,
             transform.position,
             Quaternion.identity
         );

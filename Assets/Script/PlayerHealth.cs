@@ -16,6 +16,9 @@ public class PlayerHealth : MonoBehaviour
 
     public bool isDead = false;
 
+    // Shield sistemi
+    private PlayerShield playerShield;
+
     // Hasar efekti
     public Color damageColor = Color.red;
     public float flashDuration = 0.15f;
@@ -52,6 +55,9 @@ public class PlayerHealth : MonoBehaviour
     {
         currentHealth = maxHealth;
         isDead = false;
+
+        // Kalkan bileşenini bul.
+        playerShield = GetComponent<PlayerShield>();
 
         healthBar.maxValue = maxHealth;
         healthBar.value = currentHealth;
@@ -101,7 +107,7 @@ public class PlayerHealth : MonoBehaviour
         if (flashCoroutine != null)
             return;
 
-        // İyileşme başladığında yeşil renk.
+        // İyileşme sırasında yeşil renk.
         if (otherPlayer != null &&
             !otherPlayer.isDead &&
             magneticBond.isLocked &&
@@ -110,7 +116,7 @@ public class PlayerHealth : MonoBehaviour
             ApplyBondColor(healColor);
         }
 
-        // İyileşmeden önce mor renk.
+        // Birleşme sırasında mor renk.
         else if (otherPlayer != null &&
                  !otherPlayer.isDead &&
                  magneticBond.isLocked)
@@ -161,6 +167,11 @@ public class PlayerHealth : MonoBehaviour
         if (isDead)
             return;
 
+        // Kalkan aktifken hasar alma.
+        if (playerShield != null &&
+            playerShield.IsShieldActive)
+            return;
+
         if (collision.gameObject.GetComponent<EnemyMovement>() != null)
         {
             if (Time.time >= nextDamageTime)
@@ -174,6 +185,11 @@ public class PlayerHealth : MonoBehaviour
     public void TakeDamage(int damage)
     {
         if (isDead)
+            return;
+
+        // Kalkan aktifken bütün hasarları engelle.
+        if (playerShield != null &&
+            playerShield.IsShieldActive)
             return;
 
         currentHealth = Mathf.Max(0, currentHealth - damage);
@@ -199,14 +215,12 @@ public class PlayerHealth : MonoBehaviour
         if (isDead || currentHealth >= maxHealth || amount <= 0)
             return;
 
-        // Önceki can miktarını sakla.
         int previousHealth = currentHealth;
 
         currentHealth = Mathf.Min(
             maxHealth, currentHealth + amount
         );
 
-        // Gerçek kazanılan can miktarını hesapla.
         int actualHeal = currentHealth - previousHealth;
 
         healthBar.value = currentHealth;
