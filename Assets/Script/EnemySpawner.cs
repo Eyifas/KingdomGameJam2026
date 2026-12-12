@@ -5,6 +5,7 @@ public class EnemySpawner : MonoBehaviour
     public GameObject enemyPrefab;
 
     public Transform[] spawnPoints;
+    public Transform[] exitPoints;
 
     public Transform player1;
     public Transform player2;
@@ -58,5 +59,8 @@ public class EnemySpawner : MonoBehaviour
 
         enemyMovement.player1 = player1;
         enemyMovement.player2 = player2;
+
+        enemyMovement.exitPoint =
+            exitPoints[randomIndex];
     }
 }

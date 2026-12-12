@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class PlayerHealth : MonoBehaviour
 {
@@ -104,11 +105,15 @@ public class PlayerHealth : MonoBehaviour
 
         Debug.Log(gameObject.name + " öldü!");
 
-        // İki oyuncu da öldüyse oyun biter.
+        // İki oyuncu da öldüğünde sahneyi değiştir.
         if (otherPlayer.isDead)
-        {
-            Debug.Log("GAME OVER");
-            Time.timeScale = 0f;
-        }
+{
+    GameResults.player1Score = ScoreManager.Instance.player1Score;
+    GameResults.player2Score = ScoreManager.Instance.player2Score;
+    GameResults.survivalTime = ScoreManager.Instance.survivalTime;
+
+    Time.timeScale = 1f;
+    SceneManager.LoadScene("EndScene");
+}
     }
 }

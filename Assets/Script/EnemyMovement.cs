@@ -6,6 +6,7 @@ public class EnemyMovement : MonoBehaviour
 
     public Transform player1;
     public Transform player2;
+    public Transform exitPoint;
 
     private Rigidbody2D rb;
     private Transform target;
@@ -35,6 +36,29 @@ public class EnemyMovement : MonoBehaviour
             return;
         }
 
+        // Önce kapıdan çık.
+        if (exitPoint != null)
+        {
+            Vector2 direction =
+                (Vector2)exitPoint.position - rb.position;
+
+            if (direction.magnitude > 0.1f)
+            {
+                float speed = Mathf.Min(
+                    moveSpeed,
+                    direction.magnitude / Time.fixedDeltaTime
+                );
+
+                rb.linearVelocity =
+                    direction.normalized * speed;
+
+                return;
+            }
+
+            exitPoint = null;
+        }
+
+        // Kapıdan çıktıktan sonra oyuncuyu takip et.
         if (!p1Alive)
         {
             target = player2;
@@ -55,10 +79,11 @@ public class EnemyMovement : MonoBehaviour
                 ? player1 : player2;
         }
 
-        Vector2 direction =
+        Vector2 targetDirection =
             ((Vector2)target.position -
              rb.position).normalized;
 
-        rb.linearVelocity = direction * moveSpeed;
+        rb.linearVelocity =
+            targetDirection * moveSpeed;
     }
 }
