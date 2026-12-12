@@ -11,6 +11,8 @@ public class PlayerShooting : MonoBehaviour
     public GameObject bulletPrefab;
     public MagneticBond magneticBond;
 
+    public ParticleSystem shootEffect;
+
     public float spawnOffset = 0.65f;
 
     private Vector2 lastDirection = Vector2.up;
@@ -58,5 +60,14 @@ public class PlayerShooting : MonoBehaviour
             lastDirection,
             playerID
         );
+
+        // Ateş etme efekti
+        if (shootEffect != null)
+        {
+            shootEffect.transform.position =
+                spawnPosition;
+
+            shootEffect.Emit(8);
+        }
     }
 }
