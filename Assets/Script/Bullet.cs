@@ -34,6 +34,15 @@ public class Bullet : MonoBehaviour
 
         ScoreManager.Instance.AddKill(ownerID);
 
+        // Power-up düşürme sistemi
+        EnemyPowerUpDrop powerUpDrop =
+            other.GetComponent<EnemyPowerUpDrop>();
+
+        if (powerUpDrop != null)
+        {
+            powerUpDrop.TryDrop();
+        }
+
         Destroy(other.gameObject);
         Destroy(gameObject);
     }
