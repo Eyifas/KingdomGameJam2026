@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1949125217590442768}
   - component: {fileID: 4055192808977382147}
-  - component: {fileID: 94386995722774524}
   - component: {fileID: 5844004840974436186}
   - component: {fileID: 821000781196731430}
   - component: {fileID: 6300182853359688096}
@@ -104,19 +103,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &94386995722774524
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1511706169011820652}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d521c4b4aec9495691b8a7aae9220c9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TeleportState
-  oneUseOnly: 1
 --- !u!114 &5844004840974436186
 MonoBehaviour:
   m_ObjectHideFlags: 0

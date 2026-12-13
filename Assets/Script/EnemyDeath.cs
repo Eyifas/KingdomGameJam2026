@@ -58,13 +58,6 @@ public class EnemyDeath : MonoBehaviour
         // Skoru oyuncuya ver.
         ScoreManager.Instance.AddKill(playerID);
 
-        // Power-up düşürme sistemi.
-        EnemyPowerUpDrop drop =
-            GetComponent<EnemyPowerUpDrop>();
-
-        if (drop != null)
-            drop.TryDrop();
-
         // Cesedi oluştur.
         if (corpsePrefab != null)
         {
@@ -78,10 +71,20 @@ public class EnemyDeath : MonoBehaviour
         }
         else
         {
+            DropPowerUp();
             Destroy(gameObject);
         }
 
         return true;
+    }
+
+    private void DropPowerUp()
+    {
+        EnemyPowerUpDrop drop =
+            GetComponent<EnemyPowerUpDrop>();
+
+        if (drop != null)
+            drop.TryDrop();
     }
 
     private IEnumerator FadeCorpse(GameObject corpse)
@@ -92,13 +95,15 @@ public class EnemyDeath : MonoBehaviour
         // İlk 1 saniye ceset olduğu gibi kalsın.
         yield return new WaitForSeconds(visibleDuration);
 
+        // Kemikler silinmeye başladığında power-up oluştur.
+        DropPowerUp();
+
         if (sprite != null)
         {
             Color originalColor = sprite.color;
 
             float elapsedTime = 0f;
 
-            // Sonraki 1 saniye yavaşça silinsin.
             while (elapsedTime < fadeDuration)
             {
                 elapsedTime += Time.deltaTime;
@@ -117,7 +122,6 @@ public class EnemyDeath : MonoBehaviour
             }
         }
 
-        // Cesedi ve eski iskeleti tamamen sil.
         Destroy(corpse);
         Destroy(gameObject);
     }
