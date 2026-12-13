@@ -19,13 +19,17 @@ public class EnemySpawner : MonoBehaviour
 
     public int currentWave = 1;
 
-    public float waveDuration = 30f;
-    public float breakDuration = 5f;
+    public float waveDuration = 10f;
+    public float breakDuration = 1f;
+
+    [Header("Difficulty Settings")]
+
+    public int difficultyOffset = 2;
 
     [Header("Spawn Settings")]
 
     public float spawnInterval = 2.8f;
-    public float minimumSpawnInterval = 0.7f;
+    public float minimumSpawnInterval = 0.5f;
 
     [Header("Enemy Speed")]
 
@@ -46,7 +50,6 @@ public class EnemySpawner : MonoBehaviour
     {
         currentWave = 1;
 
-        // Oyun başlangıcında 3 saniye bekle.
         yield return new WaitForSeconds(initialDelay);
 
         StartCoroutine(WaveSystem());
@@ -61,17 +64,21 @@ public class EnemySpawner : MonoBehaviour
             float waveEndTime =
                 Time.time + waveDuration;
 
+            // Eski üçüncü dalganın zorluğundan başla.
+            int difficultyWave =
+                currentWave + difficultyOffset;
+
             float currentInterval = Mathf.Max(
                 minimumSpawnInterval,
                 spawnInterval -
-                Mathf.Min(currentWave - 1, 3) * 0.5f -
-                Mathf.Max(currentWave - 4, 0) * 0.3f
+                Mathf.Min(difficultyWave - 1, 3) * 0.5f -
+                Mathf.Max(difficultyWave - 4, 0) * 0.3f
             );
 
             float currentSpeed = Mathf.Min(
                 maximumEnemySpeed,
                 startEnemySpeed +
-                (currentWave - 1) * speedIncrease
+                (difficultyWave - 1) * speedIncrease
             );
 
             Debug.Log("WAVE " + currentWave);
