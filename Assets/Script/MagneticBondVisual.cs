@@ -1,39 +1,72 @@
 using UnityEngine;
 
+[RequireComponent(typeof(LineRenderer))]
 public class MagneticBondVisual : MonoBehaviour
 {
     public MagneticBond magneticBond;
 
-    public Color bondColor = new Color(0.7f, 0.4f, 1f);
+    [Header("White Core")]
+    public Color bondColor = Color.white;
 
-    public float minWidth = 0.03f;
-    public float maxWidth = 0.10f;
+    public float minWidth = 0.012f;
+    public float maxWidth = 0.025f;
+    public float coreWaveMultiplier = 0.35f;
 
-    public float waveAmount = 0.12f;
-    public float waveSpeed = 20f;
+    [Header("Purple Electricity")]
+    public Color electricColor =
+        new Color(0.65f, 0.25f, 1f, 0.9f);
 
-    public int pointCount = 12;
+    public float electricWidth = 0.06f;
+    public float waveAmount = 0.15f;
+    public float waveSpeed = 25f;
+
+    public int pointCount = 40;
 
     private LineRenderer line;
+    private LineRenderer electricLine;
 
     private void Awake()
     {
         line = GetComponent<LineRenderer>();
         line.useWorldSpace = true;
         line.enabled = false;
+
+        GameObject effect =
+            new GameObject("PurpleElectricity");
+
+        effect.transform.SetParent(transform, false);
+
+        electricLine =
+            effect.AddComponent<LineRenderer>();
+
+        electricLine.sharedMaterial =
+            line.sharedMaterial;
+
+        electricLine.useWorldSpace = true;
+
+        electricLine.sortingLayerID =
+            line.sortingLayerID;
+
+        electricLine.sortingOrder =
+            line.sortingOrder - 1;
+
+        electricLine.enabled = false;
     }
 
     private void LateUpdate()
     {
-        if (!magneticBond.isInRange ||
+        if (magneticBond == null ||
+            !magneticBond.isInRange ||
             magneticBond.isLocked ||
             magneticBond.IsSeparating)
         {
             line.enabled = false;
+            electricLine.enabled = false;
             return;
         }
 
         line.enabled = true;
+        electricLine.enabled = true;
 
         Vector3 start = magneticBond.player1.position;
         Vector3 end = magneticBond.player2.position;
@@ -44,7 +77,8 @@ public class MagneticBondVisual : MonoBehaviour
             1f - distance / magneticBond.magneticRange
         );
 
-        // Yaklaştıkça bağ kalınlaşır.
+        // BEYAZ ENERJİ ÇİZGİSİ
+
         float width = Mathf.Lerp(
             minWidth, maxWidth, strength
         );
@@ -52,35 +86,75 @@ public class MagneticBondVisual : MonoBehaviour
         line.startWidth = width;
         line.endWidth = width;
 
-        line.startColor = bondColor;
-        line.endColor = bondColor;
+        line.startColor = Color.white;
+        line.endColor = Color.white;
+
+        // MOR ELEKTRİK ÇİZGİSİ
+
+        electricLine.startColor = electricColor;
+        electricLine.endColor = electricColor;
+
+        electricLine.startWidth = electricWidth;
+        electricLine.endWidth = electricWidth;
 
         int count = Mathf.Max(2, pointCount);
-        line.positionCount = count;
 
-        Vector2 direction = ((Vector2)(end - start)).normalized;
+        line.positionCount = count;
+        electricLine.positionCount = count;
+
+        Vector2 direction =
+            ((Vector2)(end - start)).normalized;
 
         Vector3 perpendicular = new Vector3(
-            -direction.y, direction.x, 0f
+            -direction.y,
+            direction.x,
+            0f
         );
 
         for (int i = 0; i < count; i++)
         {
             float t = (float)i / (count - 1);
 
-            Vector3 position = Vector3.Lerp(start, end, t);
+            Vector3 position =
+                Vector3.Lerp(start, end, t);
 
-            if (i != 0 && i != count - 1)
-            {
-                float wave = Mathf.Sin(
-                    i * 4f + Time.time * waveSpeed
-                );
+            float wave = Mathf.Sin(
+                i * 2.5f + Time.time * waveSpeed
+            );
 
-                position += perpendicular *
-                    wave * waveAmount;
-            }
+            float envelope = Mathf.Sin(t * Mathf.PI);
 
-            line.SetPosition(i, position);
+            // Beyaz çizginin kıvrımları.
+            Vector3 corePosition =
+                position +
+                perpendicular *
+                wave *
+                waveAmount *
+                coreWaveMultiplier *
+                envelope;
+
+            // Mor çizginin kıvrımları.
+            Vector3 electricPosition =
+                position +
+                perpendicular *
+                wave *
+                waveAmount *
+                envelope;
+
+            line.SetPosition(i, corePosition);
+
+            electricLine.SetPosition(
+                i, electricPosition
+            );
         }
+    }
+
+    private void OnDisable()
+    {
+        if (line != null)
+            line.enabled = false;
+
+        if (electricLine != null)
+            electricLine.enabled = false;
     }
 }

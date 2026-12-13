@@ -11,6 +11,10 @@ public class EnemySpawner : MonoBehaviour
     public Transform player1;
     public Transform player2;
 
+    [Header("Start Settings")]
+
+    public float initialDelay = 3f;
+
     [Header("Wave Settings")]
 
     public int currentWave = 1;
@@ -20,14 +24,14 @@ public class EnemySpawner : MonoBehaviour
 
     [Header("Spawn Settings")]
 
-    public float spawnInterval = 1.2f;
-    public float minimumSpawnInterval = 0.3f;
+    public float spawnInterval = 2.8f;
+    public float minimumSpawnInterval = 0.7f;
 
     [Header("Enemy Speed")]
 
-    public float startEnemySpeed = 2f;
+    public float startEnemySpeed = 1.4f;
     public float maximumEnemySpeed = 3f;
-    public float speedIncrease = 0.2f;
+    public float speedIncrease = 0.1f;
 
     [Header("Audio Settings")]
 
@@ -38,9 +42,12 @@ public class EnemySpawner : MonoBehaviour
 
     public bool isBreak;
 
-    private void Start()
+    private IEnumerator Start()
     {
         currentWave = 1;
+
+        // Oyun başlangıcında 3 saniye bekle.
+        yield return new WaitForSeconds(initialDelay);
 
         StartCoroutine(WaveSystem());
     }
