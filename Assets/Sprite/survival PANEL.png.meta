@@ -1,0 +1,2160 @@
+fileFormatVersion: 2
+guid: 47fa8e3ad8d7547baab5ff3ef338e61b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6702822690265706354
+    second: survival PANEL_0
+  - first:
+      213: -4400195384584703487
+    second: survival PANEL_1
+  - first:
+      213: 4415492030616835153
+    second: survival PANEL_2
+  - first:
+      213: 6198010790334734952
+    second: survival PANEL_3
+  - first:
+      213: 5102010363237822657
+    second: survival PANEL_4
+  - first:
+      213: 2860243272166999323
+    second: survival PANEL_5
+  - first:
+      213: 9076593484484795880
+    second: survival PANEL_6
+  - first:
+      213: -1810397714868825554
+    second: survival PANEL_7
+  - first:
+      213: -5445366973357157065
+    second: survival PANEL_8
+  - first:
+      213: -2571333796841305637
+    second: survival PANEL_9
+  - first:
+      213: -7617076680863161130
+    second: survival PANEL_10
+  - first:
+      213: -8915869684327534811
+    second: survival PANEL_11
+  - first:
+      213: -6100150624125929504
+    second: survival PANEL_12
+  - first:
+      213: -2150779300669330748
+    second: survival PANEL_13
+  - first:
+      213: -7128046046244891843
+    second: survival PANEL_14
+  - first:
+      213: -3547700890002647204
+    second: survival PANEL_15
+  - first:
+      213: 1864856993381917008
+    second: survival PANEL_16
+  - first:
+      213: 8251515967900646391
+    second: survival PANEL_17
+  - first:
+      213: -7384620485299796873
+    second: survival PANEL_18
+  - first:
+      213: -6959809193023125162
+    second: survival PANEL_19
+  - first:
+      213: -3926568773329195227
+    second: survival PANEL_20
+  - first:
+      213: -8523890114280143631
+    second: survival PANEL_21
+  - first:
+      213: -8958727874833363652
+    second: survival PANEL_22
+  - first:
+      213: 1505931210931052842
+    second: survival PANEL_23
+  - first:
+      213: 3094387476345536064
+    second: survival PANEL_24
+  - first:
+      213: -8714220076921125279
+    second: survival PANEL_25
+  - first:
+      213: 3413730197635017565
+    second: survival PANEL_26
+  - first:
+      213: 666785572459835805
+    second: survival PANEL_27
+  - first:
+      213: -4605576147242744928
+    second: survival PANEL_28
+  - first:
+      213: -5549046839189389265
+    second: survival PANEL_29
+  - first:
+      213: -7332545997783599466
+    second: survival PANEL_30
+  - first:
+      213: -5308324473670808489
+    second: survival PANEL_31
+  - first:
+      213: 7881585324080260497
+    second: survival PANEL_32
+  - first:
+      213: -6595293860777641965
+    second: survival PANEL_33
+  - first:
+      213: 4159280036386027064
+    second: survival PANEL_34
+  - first:
+      213: 5991668090411424688
+    second: survival PANEL_35
+  - first:
+      213: -6186331877960948007
+    second: survival PANEL_36
+  - first:
+      213: 7530634041582107658
+    second: survival PANEL_37
+  - first:
+      213: -7200749126722011649
+    second: survival PANEL_38
+  - first:
+      213: 222445196320161138
+    second: survival PANEL_39
+  - first:
+      213: 4028851795349534336
+    second: survival PANEL_40
+  - first:
+      213: -4670165695161484828
+    second: survival PANEL_41
+  - first:
+      213: 1675953612295380152
+    second: survival PANEL_42
+  - first:
+      213: 4064481754617431704
+    second: survival PANEL_43
+  - first:
+      213: 7107494092219520666
+    second: survival PANEL_44
+  - first:
+      213: -7407136967536722807
+    second: survival PANEL_45
+  - first:
+      213: -5598325719603665277
+    second: survival PANEL_46
+  - first:
+      213: -7483358247796568588
+    second: survival PANEL_47
+  - first:
+      213: -5963552031893407249
+    second: survival PANEL_48
+  - first:
+      213: -6424424059916670463
+    second: survival PANEL_49
+  - first:
+      213: -7153910838327959299
+    second: survival PANEL_50
+  - first:
+      213: -7870598130056384834
+    second: survival PANEL_51
+  - first:
+      213: -1844950508518921769
+    second: survival PANEL_52
+  - first:
+      213: 7865875523605032023
+    second: survival PANEL_53
+  - first:
+      213: 3595794971971657882
+    second: survival PANEL_54
+  - first:
+      213: -8429174818908971564
+    second: survival PANEL_55
+  - first:
+      213: 6683465919360814922
+    second: survival PANEL_56
+  - first:
+      213: -817841224101783490
+    second: survival PANEL_57
+  - first:
+      213: -7391104588741966558
+    second: survival PANEL_58
+  - first:
+      213: 5064829803063421303
+    second: survival PANEL_59
+  - first:
+      213: 5876380195018531301
+    second: survival PANEL_60
+  - first:
+      213: 1121849793592553140
+    second: survival PANEL_61
+  - first:
+      213: 5235725865824130997
+    second: survival PANEL_62
+  - first:
+      213: -3714538547632191527
+    second: survival PANEL_63
+  - first:
+      213: -8315495777130842559
+    second: survival PANEL_64
+  - first:
+      213: 5990205031041639765
+    second: survival PANEL_65
+  - first:
+      213: -6189448648954564151
+    second: survival PANEL_66
+  - first:
+      213: -7180379365540616811
+    second: survival PANEL_67
+  - first:
+      213: 6028048615050662208
+    second: survival PANEL_68
+  - first:
+      213: -5391586146948869031
+    second: survival PANEL_69
+  - first:
+      213: 7442398520397043350
+    second: survival PANEL_70
+  - first:
+      213: 5312479883855595700
+    second: survival PANEL_71
+  - first:
+      213: -4871898252270305114
+    second: survival PANEL_72
+  - first:
+      213: 7573684093246255085
+    second: survival PANEL_73
+  - first:
+      213: -5025868465298623337
+    second: survival PANEL_74
+  - first:
+      213: 547005550977313298
+    second: survival PANEL_75
+  - first:
+      213: -668010750749428966
+    second: survival PANEL_76
+  - first:
+      213: -8591147756580131143
+    second: survival PANEL_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: survival PANEL_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1661
+        width: 153
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80d84ab64acaf2a0800000000000000
+      internalID: -6702822690265706354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_1
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1815
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102f3876c9d5fe2c0800000000000000
+      internalID: -4400195384584703487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_2
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1739
+        width: 12
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1541c798b9af64d30800000000000000
+      internalID: 4415492030616835153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_3
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1751
+        width: 90
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862a0ffa9f1c30650800000000000000
+      internalID: 6198010790334734952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_4
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1833
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0f62dc46bfdc640800000000000000
+      internalID: 5102010363237822657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_5
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 1803
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1507b01a10a1b720800000000000000
+      internalID: 2860243272166999323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_6
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1819
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed575d2fa986fd70800000000000000
+      internalID: 9076593484484795880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_7
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1751
+        width: 172
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e229017cedc20e6e0800000000000000
+      internalID: -1810397714868825554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_8
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 1723
+        width: 150
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7351769a69b2e64b0800000000000000
+      internalID: -5445366973357157065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_9
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1819
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd941580989c05cd0800000000000000
+      internalID: -2571333796841305637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_10
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 1755
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d46d32ad15ba4690800000000000000
+      internalID: -7617076680863161130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_11
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1747
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52fabf9a2c7744480800000000000000
+      internalID: -8915869684327534811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_12
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 1719
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7b89cc359e75ba0800000000000000
+      internalID: -6100150624125929504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_13
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 1741
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca67511f95e622e0800000000000000
+      internalID: -2150779300669330748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_14
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 1723
+        width: 58
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3312fe03e7141d90800000000000000
+      internalID: -7128046046244891843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_15
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 1731
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c571e0a46d804cec0800000000000000
+      internalID: -3547700890002647204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_16
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 1751
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051ae671e8d41e910800000000000000
+      internalID: 1864856993381917008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_17
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 1747
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb7e2ded06438270800000000000000
+      internalID: 8251515967900646391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_18
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 1719
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77402a44bce848990800000000000000
+      internalID: -7384620485299796873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_19
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 1703
+        width: 140
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659cb51e96ac96f90800000000000000
+      internalID: -6959809193023125162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_20
+      rect:
+        serializedVersion: 2
+        x: 2131
+        y: 1747
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f629721860289c0800000000000000
+      internalID: -3926568773329195227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_21
+      rect:
+        serializedVersion: 2
+        x: 2133
+        y: 1755
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f44ed14a1f05b980800000000000000
+      internalID: -8523890114280143631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_22
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 1791
+        width: 12
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dca2596743ca380800000000000000
+      internalID: -8958727874833363652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_23
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 1763
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2128b3257426e410800000000000000
+      internalID: 1505931210931052842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_24
+      rect:
+        serializedVersion: 2
+        x: 2493
+        y: 1751
+        width: 210
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e3ef4d30971fa20800000000000000
+      internalID: 3094387476345536064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_25
+      rect:
+        serializedVersion: 2
+        x: 2697
+        y: 1829
+        width: 26
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1660a8c820fd01780800000000000000
+      internalID: -8714220076921125279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_26
+      rect:
+        serializedVersion: 2
+        x: 2701
+        y: 1815
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b2f0d2781006f20800000000000000
+      internalID: 3413730197635017565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_27
+      rect:
+        serializedVersion: 2
+        x: 2795
+        y: 1799
+        width: 100
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91f2d302f5e04900800000000000000
+      internalID: 666785572459835805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_28
+      rect:
+        serializedVersion: 2
+        x: 3183
+        y: 1605
+        width: 54
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3859d35e4b510c0800000000000000
+      internalID: -4605576147242744928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_29
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1687
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20cc14cc43ddf2b0800000000000000
+      internalID: -5549046839189389265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_30
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1715
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69675e6b3409d3a90800000000000000
+      internalID: -7332545997783599466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_31
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1719
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cc652140b0556b0800000000000000
+      internalID: -5308324473670808489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_32
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 1727
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1956cb40814016d60800000000000000
+      internalID: 7881585324080260497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_33
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 1727
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318b80f4d2fc874a0800000000000000
+      internalID: -6595293860777641965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_34
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 1723
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836b922082bb8b930800000000000000
+      internalID: 4159280036386027064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_35
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 1719
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb140d026ea62350800000000000000
+      internalID: 5991668090411424688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_36
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1719
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6667ffeebb52aa0800000000000000
+      internalID: -6186331877960948007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_37
+      rect:
+        serializedVersion: 2
+        x: 1897
+        y: 1723
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c37f503cf228860800000000000000
+      internalID: 7530634041582107658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_38
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 1719
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdb70902dcc11c90800000000000000
+      internalID: -7200749126722011649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_39
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1695
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27db7ac3ab8461300800000000000000
+      internalID: 222445196320161138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_40
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1691
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086f082bc5b59e730800000000000000
+      internalID: 4028851795349534336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3289
+        height: 1663
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e93fa93b0d303fb0800000000000000
+      internalID: -4670165695161484828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_42
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1637
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc16e84eee224710800000000000000
+      internalID: 1675953612295380152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_43
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1637
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896470c0f90f76830800000000000000
+      internalID: 4064481754617431704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_44
+      rect:
+        serializedVersion: 2
+        x: 3221
+        y: 1565
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a969ee14834e2a260800000000000000
+      internalID: 7107494092219520666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_45
+      rect:
+        serializedVersion: 2
+        x: 3233
+        y: 1593
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c3f473c20943990800000000000000
+      internalID: -7407136967536722807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_46
+      rect:
+        serializedVersion: 2
+        x: 2653
+        y: 247
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38627125b60ce42b0800000000000000
+      internalID: -5598325719603665277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_47
+      rect:
+        serializedVersion: 2
+        x: 2011
+        y: 209
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd88197255c52890800000000000000
+      internalID: -7483358247796568588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_48
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 177
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe93f63f5053d3da0800000000000000
+      internalID: -5963552031893407249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_49
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 137
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aa1360b5cd7d6a0800000000000000
+      internalID: -6424424059916670463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_50
+      rect:
+        serializedVersion: 2
+        x: 2263
+        y: 129
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df025aedef338bc90800000000000000
+      internalID: -7153910838327959299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_51
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 117
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebea22073b406c290800000000000000
+      internalID: -7870598130056384834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_52
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 117
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9ad87994b6566e0800000000000000
+      internalID: -1844950508518921769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_53
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 125
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ceaef0d14392d60800000000000000
+      internalID: 7865875523605032023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_54
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 97
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90a185c974d6e130800000000000000
+      internalID: 3595794971971657882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_55
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 97
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd5341792e850b80800000000000000
+      internalID: -8429174818908971564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_56
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 99
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f4ee7d7d070cc50800000000000000
+      internalID: 6683465919360814922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_57
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 95
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e381eb26db176a4f0800000000000000
+      internalID: -817841224101783490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_58
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 83
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225864a49858d6990800000000000000
+      internalID: -7391104588741966558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_59
+      rect:
+        serializedVersion: 2
+        x: 2525
+        y: 97
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779286b0fd3e94640800000000000000
+      internalID: 5064829803063421303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_60
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 67
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1683927a81d8150800000000000000
+      internalID: 5876380195018531301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_61
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 71
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beed66817c919f00800000000000000
+      internalID: 1121849793592553140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_62
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 67
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b795c55fe809a840800000000000000
+      internalID: 5235725865824130997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_63
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d743e31fde437cc0800000000000000
+      internalID: -3714538547632191527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_64
+      rect:
+        serializedVersion: 2
+        x: 2331
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146fad8e5ac699c80800000000000000
+      internalID: -8315495777130842559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_65
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 69
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555aefefcbb712350800000000000000
+      internalID: 5990205031041639765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_66
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1ba833f39aa1aa0800000000000000
+      internalID: -6189448648954564151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_67
+      rect:
+        serializedVersion: 2
+        x: 2559
+        y: 67
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5952864a20b2a5c90800000000000000
+      internalID: -7180379365540616811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_68
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 51
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04151e4074ee7a350800000000000000
+      internalID: 6028048615050662208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_69
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 47
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954123717fc3d25b0800000000000000
+      internalID: -5391586146948869031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_70
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 55
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6969825d506b84760800000000000000
+      internalID: 7442398520397043350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_71
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 31
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b80f91ce48b9b940800000000000000
+      internalID: 5312479883855595700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_72
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 19
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0059b1a5a836cb0800000000000000
+      internalID: -4871898252270305114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_73
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 11
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def28f24e812b1960800000000000000
+      internalID: 7573684093246255085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_74
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 0
+        width: 46
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794b90e4247804ab0800000000000000
+      internalID: -5025868465298623337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_75
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 0
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a6b2486aa579700800000000000000
+      internalID: 547005550977313298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_76
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 0
+        width: 112
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13307fe2cfbab6f0800000000000000
+      internalID: -668010750749428966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: survival PANEL_77
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 0
+        width: 78
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bea52c12ac16c880800000000000000
+      internalID: -8591147756580131143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      survival PANEL_0: -6702822690265706354
+      survival PANEL_1: -4400195384584703487
+      survival PANEL_10: -7617076680863161130
+      survival PANEL_11: -8915869684327534811
+      survival PANEL_12: -6100150624125929504
+      survival PANEL_13: -2150779300669330748
+      survival PANEL_14: -7128046046244891843
+      survival PANEL_15: -3547700890002647204
+      survival PANEL_16: 1864856993381917008
+      survival PANEL_17: 8251515967900646391
+      survival PANEL_18: -7384620485299796873
+      survival PANEL_19: -6959809193023125162
+      survival PANEL_2: 4415492030616835153
+      survival PANEL_20: -3926568773329195227
+      survival PANEL_21: -8523890114280143631
+      survival PANEL_22: -8958727874833363652
+      survival PANEL_23: 1505931210931052842
+      survival PANEL_24: 3094387476345536064
+      survival PANEL_25: -8714220076921125279
+      survival PANEL_26: 3413730197635017565
+      survival PANEL_27: 666785572459835805
+      survival PANEL_28: -4605576147242744928
+      survival PANEL_29: -5549046839189389265
+      survival PANEL_3: 6198010790334734952
+      survival PANEL_30: -7332545997783599466
+      survival PANEL_31: -5308324473670808489
+      survival PANEL_32: 7881585324080260497
+      survival PANEL_33: -6595293860777641965
+      survival PANEL_34: 4159280036386027064
+      survival PANEL_35: 5991668090411424688
+      survival PANEL_36: -6186331877960948007
+      survival PANEL_37: 7530634041582107658
+      survival PANEL_38: -7200749126722011649
+      survival PANEL_39: 222445196320161138
+      survival PANEL_4: 5102010363237822657
+      survival PANEL_40: 4028851795349534336
+      survival PANEL_41: -4670165695161484828
+      survival PANEL_42: 1675953612295380152
+      survival PANEL_43: 4064481754617431704
+      survival PANEL_44: 7107494092219520666
+      survival PANEL_45: -7407136967536722807
+      survival PANEL_46: -5598325719603665277
+      survival PANEL_47: -7483358247796568588
+      survival PANEL_48: -5963552031893407249
+      survival PANEL_49: -6424424059916670463
+      survival PANEL_5: 2860243272166999323
+      survival PANEL_50: -7153910838327959299
+      survival PANEL_51: -7870598130056384834
+      survival PANEL_52: -1844950508518921769
+      survival PANEL_53: 7865875523605032023
+      survival PANEL_54: 3595794971971657882
+      survival PANEL_55: -8429174818908971564
+      survival PANEL_56: 6683465919360814922
+      survival PANEL_57: -817841224101783490
+      survival PANEL_58: -7391104588741966558
+      survival PANEL_59: 5064829803063421303
+      survival PANEL_6: 9076593484484795880
+      survival PANEL_60: 5876380195018531301
+      survival PANEL_61: 1121849793592553140
+      survival PANEL_62: 5235725865824130997
+      survival PANEL_63: -3714538547632191527
+      survival PANEL_64: -8315495777130842559
+      survival PANEL_65: 5990205031041639765
+      survival PANEL_66: -6189448648954564151
+      survival PANEL_67: -7180379365540616811
+      survival PANEL_68: 6028048615050662208
+      survival PANEL_69: -5391586146948869031
+      survival PANEL_7: -1810397714868825554
+      survival PANEL_70: 7442398520397043350
+      survival PANEL_71: 5312479883855595700
+      survival PANEL_72: -4871898252270305114
+      survival PANEL_73: 7573684093246255085
+      survival PANEL_74: -5025868465298623337
+      survival PANEL_75: 547005550977313298
+      survival PANEL_76: -668010750749428966
+      survival PANEL_77: -8591147756580131143
+      survival PANEL_8: -5445366973357157065
+      survival PANEL_9: -2571333796841305637
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

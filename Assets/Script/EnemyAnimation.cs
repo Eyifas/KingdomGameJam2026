@@ -5,10 +5,16 @@ public class EnemyAnimation : MonoBehaviour
     public Animator animator;
     public SpriteRenderer spriteRenderer;
 
+    [Header("Attack Settings")]
+    public float attackDuration = 0.33f;
+
     private Rigidbody2D rb;
-    private Vector2 lastDirection = Vector2.down;
 
     private string currentAnimation;
+    private Vector2 lastDirection = Vector2.down;
+
+    private float attackEndTime;
+    private bool isAttacking;
 
     private void Awake()
     {
@@ -17,63 +23,84 @@ public class EnemyAnimation : MonoBehaviour
 
     private void Update()
     {
+        // Saldırı sırasında yürüme animasyonuna geçme.
+        if (isAttacking)
+        {
+            if (Time.time < attackEndTime)
+                return;
+
+            isAttacking = false;
+            currentAnimation = null;
+        }
+
         Vector2 movement = rb.linearVelocity;
 
-        if (movement.sqrMagnitude > 0.01f)
+        bool isMoving = movement.sqrMagnitude > 0.01f;
+
+        if (isMoving)
         {
             lastDirection = movement.normalized;
         }
 
-        string direction;
+        string animationName =
+            "Walk" + GetDirectionName(lastDirection);
 
-        bool horizontal =
-            Mathf.Abs(lastDirection.x) > 0.38f;
+        spriteRenderer.flipX = lastDirection.x < -0.38f;
 
-        bool vertical =
-            Mathf.Abs(lastDirection.y) > 0.38f;
+        animator.speed = isMoving ? 1f : 0f;
 
-        // Çapraz yönler
-        if (horizontal && vertical)
-        {
-            if (lastDirection.y > 0)
-                direction = "DiagonalBack";
-            else
-                direction = "DiagonalFront";
-        }
-
-        // Yan yön
-        else if (horizontal)
-        {
-            direction = "Side";
-        }
-
-        // Arka yön
-        else if (lastDirection.y > 0)
-        {
-            direction = "Back";
-        }
-
-        // Ön yön
-        else
-        {
-            direction = "Front";
-        }
-
-        // Sol yönleri aynala.
-        spriteRenderer.flipX =
-            horizontal && lastDirection.x < 0;
-
-        string animationName = "Walk" + direction;
-
-        // Aynı animasyonu yeniden başlatma.
         if (currentAnimation != animationName)
         {
-            animator.Play(animationName);
+            animator.Play(animationName, 0, 0f);
             currentAnimation = animationName;
         }
+    }
 
-        // İskelet durursa animasyonu dondur.
-        animator.speed =
-            movement.sqrMagnitude > 0.01f ? 1f : 0f;
+    public void PlayAttack(Vector2 direction)
+    {
+      Debug.Log("ISKELET SALDIRIYOR");
+        if (isAttacking)
+            return;
+
+        if (direction.sqrMagnitude > 0.001f)
+        {
+            lastDirection = direction.normalized;
+        }
+
+        isAttacking = true;
+
+        attackEndTime = Time.time + attackDuration;
+
+        spriteRenderer.flipX = lastDirection.x < -0.38f;
+
+        string animationName =
+            "Attack" + GetDirectionName(lastDirection);
+
+        animator.speed = 1f;
+
+        animator.Play(animationName, 0, 0f);
+
+        currentAnimation = animationName;
+    }
+
+    private string GetDirectionName(Vector2 direction)
+    {
+        bool horizontal = Mathf.Abs(direction.x) > 0.38f;
+        bool vertical = Mathf.Abs(direction.y) > 0.38f;
+
+        if (horizontal && vertical)
+        {
+            return direction.y > 0
+                ? "DiagonalBack"
+                : "DiagonalFront";
+        }
+
+        if (horizontal)
+            return "Side";
+
+        if (direction.y > 0)
+            return "Back";
+
+        return "Front";
     }
 }

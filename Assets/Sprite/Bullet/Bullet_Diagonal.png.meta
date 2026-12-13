@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: 6597ec03d68d44886a744c8b7d7ba389
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3982664124416670236
+    second: "sa\u011F \xE7apraz  mermi_0"
+  - first:
+      213: -5971976834599686366
+    second: "sa\u011F \xE7apraz  mermi_1"
+  - first:
+      213: 9163451141454358057
+    second: "sa\u011F \xE7apraz  mermi_2"
+  - first:
+      213: 3267977044452264644
+    second: "sa\u011F \xE7apraz  mermi_3"
+  - first:
+      213: 773505455620279681
+    second: "sa\u011F \xE7apraz  mermi_4"
+  - first:
+      213: -7516049468653135162
+    second: "sa\u011F \xE7apraz  mermi_5"
+  - first:
+      213: -6184124340022966746
+    second: "sa\u011F \xE7apraz  mermi_6"
+  - first:
+      213: -1251384860558432450
+    second: "sa\u011F \xE7apraz  mermi_7"
+  - first:
+      213: -8558652266211781512
+    second: "sa\u011F \xE7apraz  mermi_8"
+  - first:
+      213: -2916686330974377707
+    second: "sa\u011F \xE7apraz  mermi_9"
+  - first:
+      213: -5611814109051934620
+    second: "sa\u011F \xE7apraz  mermi_10"
+  - first:
+      213: 5293438532311085693
+    second: "sa\u011F \xE7apraz  mermi_11"
+  - first:
+      213: -6958018198695802701
+    second: "sa\u011F \xE7apraz  mermi_12"
+  - first:
+      213: -2668679871984118127
+    second: "sa\u011F \xE7apraz  mermi_13"
+  - first:
+      213: 4524902279375302048
+    second: "sa\u011F \xE7apraz  mermi_14"
+  - first:
+      213: -5799985339620462381
+    second: "sa\u011F \xE7apraz  mermi_15"
+  - first:
+      213: 3761952326408146222
+    second: "sa\u011F \xE7apraz  mermi_16"
+  - first:
+      213: -3499591618930697411
+    second: "sa\u011F \xE7apraz  mermi_17"
+  - first:
+      213: 2226706707921205567
+    second: "sa\u011F \xE7apraz  mermi_18"
+  - first:
+      213: 3795474234195611905
+    second: "sa\u011F \xE7apraz  mermi_19"
+  - first:
+      213: -483324174927208979
+    second: "sa\u011F \xE7apraz  mermi_20"
+  - first:
+      213: 3234981080785118720
+    second: "sa\u011F \xE7apraz  mermi_21"
+  - first:
+      213: 5785681498428787837
+    second: "sa\u011F \xE7apraz  mermi_22"
+  - first:
+      213: 416942325478278525
+    second: "sa\u011F \xE7apraz  mermi_23"
+  - first:
+      213: 5443349152713499404
+    second: "sa\u011F \xE7apraz  mermi_24"
+  - first:
+      213: -4204946717390255695
+    second: "sa\u011F \xE7apraz  mermi_25"
+  - first:
+      213: -7309135504447050346
+    second: "sa\u011F \xE7apraz  mermi_26"
+  - first:
+      213: 856405946137508735
+    second: "sa\u011F \xE7apraz  mermi_27"
+  - first:
+      213: -4519359703190520198
+    second: "sa\u011F \xE7apraz  mermi_28"
+  - first:
+      213: -5074008896084029700
+    second: "sa\u011F \xE7apraz  mermi_29"
+  - first:
+      213: 7385972805263187766
+    second: "sa\u011F \xE7apraz  mermi_30"
+  - first:
+      213: -7950971121173100403
+    second: "sa\u011F \xE7apraz  mermi_31"
+  - first:
+      213: 7460661776839353873
+    second: "sa\u011F \xE7apraz  mermi_32"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1010
+        height: 1328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a3c8b8be3454730800000000000000
+      internalID: 3982664124416670236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_1"
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 81
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fe2d6b5b64f1da0800000000000000
+      internalID: -5971976834599686366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_2"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926e80b534e1b2f70800000000000000
+      internalID: 9163451141454358057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_3"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 82
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca45b4becf2a5d20800000000000000
+      internalID: 3267977044452264644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_4"
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dc21a1d1b0cba00800000000000000
+      internalID: 773505455620279681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_5"
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 327
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca9aaa74d0a1b790800000000000000
+      internalID: -7516049468653135162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_6"
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 435
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626851a7da39d2aa0800000000000000
+      internalID: -6184124340022966746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_7"
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 54
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37ec15791032aee0800000000000000
+      internalID: -1251384860558432450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_8"
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 0
+        width: 836
+        height: 1437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874da5c0c1f893980800000000000000
+      internalID: -8558652266211781512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_9"
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 241
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519e8093c39d587d0800000000000000
+      internalID: -2916686330974377707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_10"
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 243
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4682f6cecc4de12b0800000000000000
+      internalID: -5611814109051934620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_11"
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7274ce9c42167940800000000000000
+      internalID: 5293438532311085693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_12"
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 235
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8880e3057207f90800000000000000
+      internalID: -6958018198695802701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_13"
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 385
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196d623bbc1f6fad0800000000000000
+      internalID: -2668679871984118127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_14"
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 358
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad258d26aeabce30800000000000000
+      internalID: 4524902279375302048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_15"
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 357
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0f2713010528fa0800000000000000
+      internalID: -5799985339620462381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_16"
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 365
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d038d85b3253430800000000000000
+      internalID: 3761952326408146222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_17"
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b93b6d6f3fe6fc0800000000000000
+      internalID: -3499591618930697411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_18"
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 992
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f397f9804f9d6ee10800000000000000
+      internalID: 2226706707921205567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_19"
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1018
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101906be4bb3ca430800000000000000
+      internalID: 3795474234195611905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_20"
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 1028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dedda124933ea49f0800000000000000
+      internalID: -483324174927208979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_21"
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 951
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0066e4f3726f4ec20800000000000000
+      internalID: 3234981080785118720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_22"
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 985
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cc5614baeda4050800000000000000
+      internalID: 5785681498428787837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_23"
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 1015
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7545f106d649c500800000000000000
+      internalID: 416942325478278525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_24"
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 942
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0369ebd639aa8b40800000000000000
+      internalID: 5443349152713499404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_25"
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 983
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b942824d3705a5c0800000000000000
+      internalID: -4204946717390255695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_26"
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1008
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69dec32fbfbb09a90800000000000000
+      internalID: -7309135504447050346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_27"
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 999
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7bfe0baba092eb00800000000000000
+      internalID: 856405946137508735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_28"
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 983
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e3d176b420841c0800000000000000
+      internalID: -4519359703190520198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_29"
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 967
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe4db1dacf7599b0800000000000000
+      internalID: -5074008896084029700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_30"
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 64
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f5862422f308660800000000000000
+      internalID: 7385972805263187766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_31"
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 61
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88861f24e978a190800000000000000
+      internalID: -7950971121173100403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "sa\u011F \xE7apraz  mermi_32"
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 142
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11628d59b58998760800000000000000
+      internalID: 7460661776839353873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "sa\u011F \xE7apraz  mermi_0": 3982664124416670236
+      "sa\u011F \xE7apraz  mermi_1": -5971976834599686366
+      "sa\u011F \xE7apraz  mermi_10": -5611814109051934620
+      "sa\u011F \xE7apraz  mermi_11": 5293438532311085693
+      "sa\u011F \xE7apraz  mermi_12": -6958018198695802701
+      "sa\u011F \xE7apraz  mermi_13": -2668679871984118127
+      "sa\u011F \xE7apraz  mermi_14": 4524902279375302048
+      "sa\u011F \xE7apraz  mermi_15": -5799985339620462381
+      "sa\u011F \xE7apraz  mermi_16": 3761952326408146222
+      "sa\u011F \xE7apraz  mermi_17": -3499591618930697411
+      "sa\u011F \xE7apraz  mermi_18": 2226706707921205567
+      "sa\u011F \xE7apraz  mermi_19": 3795474234195611905
+      "sa\u011F \xE7apraz  mermi_2": 9163451141454358057
+      "sa\u011F \xE7apraz  mermi_20": -483324174927208979
+      "sa\u011F \xE7apraz  mermi_21": 3234981080785118720
+      "sa\u011F \xE7apraz  mermi_22": 5785681498428787837
+      "sa\u011F \xE7apraz  mermi_23": 416942325478278525
+      "sa\u011F \xE7apraz  mermi_24": 5443349152713499404
+      "sa\u011F \xE7apraz  mermi_25": -4204946717390255695
+      "sa\u011F \xE7apraz  mermi_26": -7309135504447050346
+      "sa\u011F \xE7apraz  mermi_27": 856405946137508735
+      "sa\u011F \xE7apraz  mermi_28": -4519359703190520198
+      "sa\u011F \xE7apraz  mermi_29": -5074008896084029700
+      "sa\u011F \xE7apraz  mermi_3": 3267977044452264644
+      "sa\u011F \xE7apraz  mermi_30": 7385972805263187766
+      "sa\u011F \xE7apraz  mermi_31": -7950971121173100403
+      "sa\u011F \xE7apraz  mermi_32": 7460661776839353873
+      "sa\u011F \xE7apraz  mermi_4": 773505455620279681
+      "sa\u011F \xE7apraz  mermi_5": -7516049468653135162
+      "sa\u011F \xE7apraz  mermi_6": -6184124340022966746
+      "sa\u011F \xE7apraz  mermi_7": -1251384860558432450
+      "sa\u011F \xE7apraz  mermi_8": -8558652266211781512
+      "sa\u011F \xE7apraz  mermi_9": -2916686330974377707
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

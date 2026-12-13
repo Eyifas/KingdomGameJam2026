@@ -64,6 +64,7 @@ public class PlayerHealth : MonoBehaviour
     public Sprite deathDiagonalBack;
 
     // HASAR EFEKTİ
+    public MagneticShake magneticShake;
     public Color damageColor = Color.red;
     public float flashDuration = 0.15f;
 
@@ -391,6 +392,18 @@ public class PlayerHealth : MonoBehaviour
 
         if (Time.time >= nextDamageTime)
         {
+            // Saldıran iskeletin animasyonunu oynat.
+            EnemyAnimation enemyAnimation =
+                enemy.GetComponent<EnemyAnimation>();
+
+            if (enemyAnimation != null)
+            {
+                Vector2 attackDirection =
+                    transform.position - enemy.transform.position;
+
+                enemyAnimation.PlayAttack(attackDirection);
+            }
+
             TakeDamage(enemyDamage);
             nextDamageTime = Time.time + damageCooldown;
         }
@@ -417,6 +430,12 @@ public class PlayerHealth : MonoBehaviour
         }
         else
         {
+            // Yalnızca hasar alan oyuncunun görselini sars.
+            if (magneticShake != null && aliveVisual != null)
+            {
+                magneticShake.PlayHitShake(aliveVisual.transform);
+            }
+
             if (flashCoroutine != null)
                 StopCoroutine(flashCoroutine);
 
