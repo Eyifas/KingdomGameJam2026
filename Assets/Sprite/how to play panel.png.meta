@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: eeaa3b288fab34943b1ee287a3e34089
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4493499835050383595
+    second: how to play panel_0
+  - first:
+      213: 6417955562592013238
+    second: how to play panel_1
+  - first:
+      213: -7538617572836463139
+    second: how to play panel_2
+  - first:
+      213: 314855824991061757
+    second: how to play panel_3
+  - first:
+      213: -562681007203367515
+    second: how to play panel_4
+  - first:
+      213: -2308407963935098895
+    second: how to play panel_5
+  - first:
+      213: 7199327586805783390
+    second: how to play panel_6
+  - first:
+      213: -1339267162080657419
+    second: how to play panel_7
+  - first:
+      213: -2451370885790954811
+    second: how to play panel_8
+  - first:
+      213: -2558182607270004626
+    second: how to play panel_9
+  - first:
+      213: 7585249798291448068
+    second: how to play panel_10
+  - first:
+      213: 5651880655050007260
+    second: how to play panel_11
+  - first:
+      213: 6436255144185466046
+    second: how to play panel_12
+  - first:
+      213: 792603477193991785
+    second: how to play panel_13
+  - first:
+      213: 6618233867434665100
+    second: how to play panel_14
+  - first:
+      213: -8058890144858657949
+    second: how to play panel_15
+  - first:
+      213: -4583981458403840295
+    second: how to play panel_16
+  - first:
+      213: -287577253998177131
+    second: how to play panel_17
+  - first:
+      213: -8083660915511415327
+    second: how to play panel_18
+  - first:
+      213: -4741078100705413214
+    second: how to play panel_19
+  - first:
+      213: -6520157841140092622
+    second: how to play panel_20
+  - first:
+      213: -5270091417616910741
+    second: how to play panel_21
+  - first:
+      213: -7212143104781785231
+    second: how to play panel_22
+  - first:
+      213: -7907656798304611047
+    second: how to play panel_23
+  - first:
+      213: 1745459057667579865
+    second: how to play panel_24
+  - first:
+      213: -3643097448484422879
+    second: how to play panel_25
+  - first:
+      213: -2644810442575062348
+    second: how to play panel_26
+  - first:
+      213: -5387472313043515112
+    second: how to play panel_27
+  - first:
+      213: 2011175923745166609
+    second: how to play panel_28
+  - first:
+      213: 4878777761525745934
+    second: how to play panel_29
+  - first:
+      213: 3928821931427897304
+    second: how to play panel_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: how to play panel_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1500
+        height: 933
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517ab8525b1e3a1c0800000000000000
+      internalID: -4493499835050383595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_1
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 916
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb0a849498211950800000000000000
+      internalID: 6417955562592013238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_2
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 898
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddda0914243716790800000000000000
+      internalID: -7538617572836463139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_3
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 888
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df60e0464b79e5400800000000000000
+      internalID: 314855824991061757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_4
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 889
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5c8cbea94f038f0800000000000000
+      internalID: -562681007203367515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_5
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 875
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f737f0ff23e6ffd0800000000000000
+      internalID: -2308407963935098895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_6
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 867
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b9a39eb4629e360800000000000000
+      internalID: 7199327586805783390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_7
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 883
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff36d0ac97f96de0800000000000000
+      internalID: -1339267162080657419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_8
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 866
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca02b3da2bfafdd0800000000000000
+      internalID: -2451370885790954811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_9
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 875
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68b617f8728f7cd0800000000000000
+      internalID: -2558182607270004626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_10
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 875
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401e3cfc088344960800000000000000
+      internalID: 7585249798291448068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_11
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 875
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd26825c2838f6e40800000000000000
+      internalID: 5651880655050007260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_12
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 843
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc84f0f3fb225950800000000000000
+      internalID: 6436255144185466046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_13
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 834
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96623e1c9a4effa00800000000000000
+      internalID: 792603477193991785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_14
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 786
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8427e433a0b8db50800000000000000
+      internalID: 6618233867434665100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_15
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 688
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36badcf6c12192090800000000000000
+      internalID: -8058890144858657949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_16
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 678
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9deacda862d6260c0800000000000000
+      internalID: -4583981458403840295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_17
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 634
+        width: 25
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594d4f9d202520cf0800000000000000
+      internalID: -287577253998177131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_18
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 591
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edab36f93111df80800000000000000
+      internalID: -8083660915511415327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_19
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 309
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7f113369e443eb0800000000000000
+      internalID: -4741078100705413214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_20
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 141
+        width: 63
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231fd5f1dfeb385a0800000000000000
+      internalID: -6520157841140092622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_21
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 33
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66fb1f17cfdcd6b0800000000000000
+      internalID: -5270091417616910741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_22
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 35
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177e23ace0259eb90800000000000000
+      internalID: -7212143104781785231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_23
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 31
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915d95bd90c524290800000000000000
+      internalID: -7907656798304611047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_24
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 31
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df934ed3cd193810800000000000000
+      internalID: 1745459057667579865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_25
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 34
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b34fc2c2e117dc0800000000000000
+      internalID: -3643097448484422879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_26
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 38
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bad1105aeebb4bd0800000000000000
+      internalID: -2644810442575062348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_27
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 35
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8190acfa97adb35b0800000000000000
+      internalID: -5387472313043515112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_28
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 15
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11516a3d8d129eb10800000000000000
+      internalID: 2011175923745166609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_29
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 7
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0941d57686e4b340800000000000000
+      internalID: 4878777761525745934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play panel_30
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 2
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df16881bbaf58630800000000000000
+      internalID: 3928821931427897304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      how to play panel_0: -4493499835050383595
+      how to play panel_1: 6417955562592013238
+      how to play panel_10: 7585249798291448068
+      how to play panel_11: 5651880655050007260
+      how to play panel_12: 6436255144185466046
+      how to play panel_13: 792603477193991785
+      how to play panel_14: 6618233867434665100
+      how to play panel_15: -8058890144858657949
+      how to play panel_16: -4583981458403840295
+      how to play panel_17: -287577253998177131
+      how to play panel_18: -8083660915511415327
+      how to play panel_19: -4741078100705413214
+      how to play panel_2: -7538617572836463139
+      how to play panel_20: -6520157841140092622
+      how to play panel_21: -5270091417616910741
+      how to play panel_22: -7212143104781785231
+      how to play panel_23: -7907656798304611047
+      how to play panel_24: 1745459057667579865
+      how to play panel_25: -3643097448484422879
+      how to play panel_26: -2644810442575062348
+      how to play panel_27: -5387472313043515112
+      how to play panel_28: 2011175923745166609
+      how to play panel_29: 4878777761525745934
+      how to play panel_3: 314855824991061757
+      how to play panel_30: 3928821931427897304
+      how to play panel_4: -562681007203367515
+      how to play panel_5: -2308407963935098895
+      how to play panel_6: 7199327586805783390
+      how to play panel_7: -1339267162080657419
+      how to play panel_8: -2451370885790954811
+      how to play panel_9: -2558182607270004626
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

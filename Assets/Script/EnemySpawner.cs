@@ -64,8 +64,8 @@ public class EnemySpawner : MonoBehaviour
             float currentInterval = Mathf.Max(
                 minimumSpawnInterval,
                 spawnInterval -
-                Mathf.Min(currentWave - 1, 3) * 0.2f -
-                Mathf.Max(currentWave - 4, 0) * 0.1f
+                Mathf.Min(currentWave - 1, 3) * 0.5f -
+                Mathf.Max(currentWave - 4, 0) * 0.3f
             );
 
             float currentSpeed = Mathf.Min(

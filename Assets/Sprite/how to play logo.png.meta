@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 447a2f6d44a8e45059a377215d89011f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8340875084375249416
+    second: how to play logo_0
+  - first:
+      213: 5095335765139109323
+    second: how to play logo_1
+  - first:
+      213: -3531823242864582975
+    second: how to play logo_2
+  - first:
+      213: 1001791883018958109
+    second: how to play logo_3
+  - first:
+      213: -6959553891675112431
+    second: how to play logo_4
+  - first:
+      213: 3462210754417874515
+    second: how to play logo_5
+  - first:
+      213: 2678464261612438015
+    second: how to play logo_6
+  - first:
+      213: 7904602536678341898
+    second: how to play logo_7
+  - first:
+      213: 5000456597218730823
+    second: how to play logo_8
+  - first:
+      213: 6062169137459307145
+    second: how to play logo_9
+  - first:
+      213: -5840268182904816593
+    second: how to play logo_10
+  - first:
+      213: -5929302878559803326
+    second: how to play logo_11
+  - first:
+      213: 7482773610708739253
+    second: how to play logo_12
+  - first:
+      213: 6086256767648985891
+    second: how to play logo_13
+  - first:
+      213: -1470590749492941533
+    second: how to play logo_14
+  - first:
+      213: 502169488053643092
+    second: how to play logo_15
+  - first:
+      213: -5052250903974463003
+    second: how to play logo_16
+  - first:
+      213: 2657875549058689207
+    second: how to play logo_17
+  - first:
+      213: 8434394296302719545
+    second: how to play logo_18
+  - first:
+      213: -913770799670032448
+    second: how to play logo_19
+  - first:
+      213: -879246371511593661
+    second: how to play logo_20
+  - first:
+      213: 8794263660795509548
+    second: how to play logo_21
+  - first:
+      213: 1445904530252406128
+    second: how to play logo_22
+  - first:
+      213: -820643553294565405
+    second: how to play logo_23
+  - first:
+      213: -573408132326787118
+    second: how to play logo_24
+  - first:
+      213: -6747119622605409868
+    second: how to play logo_25
+  - first:
+      213: -5886376698287461695
+    second: how to play logo_26
+  - first:
+      213: -1732727222352376100
+    second: how to play logo_27
+  - first:
+      213: 824449120149179267
+    second: how to play logo_28
+  - first:
+      213: 2912581395990554965
+    second: how to play logo_29
+  - first:
+      213: 3621366755382819333
+    second: how to play logo_30
+  - first:
+      213: 5107813158746584289
+    second: how to play logo_31
+  - first:
+      213: -763556603561973511
+    second: how to play logo_32
+  - first:
+      213: 8207926362724095715
+    second: how to play logo_33
+  - first:
+      213: 677600447830935432
+    second: how to play logo_34
+  - first:
+      213: -3798115833362306480
+    second: how to play logo_35
+  - first:
+      213: 7203503041591554036
+    second: how to play logo_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: how to play logo_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 1609
+        height: 698
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802d71882bdb0c370800000000000000
+      internalID: 8340875084375249416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_1
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 715
+        width: 242
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5b574d1e446b640800000000000000
+      internalID: 5095335765139109323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_2
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 759
+        width: 302
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce969719717cfec0800000000000000
+      internalID: -3531823242864582975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_3
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 683
+        width: 29
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15f63ee86417ed00800000000000000
+      internalID: 1001791883018958109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_4
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 700
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c748bdb92ba6f90800000000000000
+      internalID: -6959553891675112431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_5
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 672
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3565d9a665e3c0030800000000000000
+      internalID: 3462210754417874515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_6
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 212
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff10df80e01db2520800000000000000
+      internalID: 2678464261612438015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_7
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 188
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d3d51702ac2bd60800000000000000
+      internalID: 7904602536678341898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_8
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 185
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7432bf718c0356540800000000000000
+      internalID: 5000456597218730823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_9
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 194
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982299636b6212450800000000000000
+      internalID: 6062169137459307145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_10
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 193
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c31fcd70333fea0800000000000000
+      internalID: -5840268182904816593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_11
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 196
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248edbd5272e6bda0800000000000000
+      internalID: -5929302878559803326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_12
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 194
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b426f814f628d760800000000000000
+      internalID: 7482773610708739253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_13
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 192
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323f887a84ab67450800000000000000
+      internalID: 6086256767648985891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_14
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 194
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d6f7e3189679be0800000000000000
+      internalID: -1470590749492941533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_15
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 194
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4572a702d7018f600800000000000000
+      internalID: 502169488053643092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_16
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 202
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9b470229cc2e9b0800000000000000
+      internalID: -5052250903974463003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_17
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 193
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8e6d6dabba2e420800000000000000
+      internalID: 2657875549058689207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_18
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 181
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93254b6dcecfc0570800000000000000
+      internalID: 8434394296302719545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_19
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 185
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c70b8f8c42a153f0800000000000000
+      internalID: -913770799670032448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_20
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 189
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3451004651a4cc3f0800000000000000
+      internalID: -879246371511593661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_21
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 181
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bb7da94308b0a70800000000000000
+      internalID: 8794263660795509548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_22
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 188
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d92d07282e01410800000000000000
+      internalID: 1445904530252406128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_23
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 192
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efb9a6490d7c94f0800000000000000
+      internalID: -820643553294565405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_24
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 175
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d777597758da08f0800000000000000
+      internalID: -573408132326787118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_25
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 177
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b17985737a6d52a0800000000000000
+      internalID: -6747119622605409868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_26
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 179
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca607c84936f4ea0800000000000000
+      internalID: -5886376698287461695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_27
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 175
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde890b85cd14f7e0800000000000000
+      internalID: -1732727222352376100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_28
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 180
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b00ed4b18017b00800000000000000
+      internalID: 824449120149179267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_29
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 164
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559ad6f19519b6820800000000000000
+      internalID: 2912581395990554965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_30
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 163
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a700090eda14230800000000000000
+      internalID: 3621366755382819333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_31
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 173
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4f72a610992e640800000000000000
+      internalID: 5107813158746584289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_32
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 168
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8e8c6805d4765f0800000000000000
+      internalID: -763556603561973511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_33
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 177
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6dbb81a8968e170800000000000000
+      internalID: 8207926362724095715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_34
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 161
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887cb986402576900800000000000000
+      internalID: 677600447830935432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_35
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 161
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a27a8d5c16a4bc0800000000000000
+      internalID: -3798115833362306480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: how to play logo_36
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 165
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffa28cb9dbf7f360800000000000000
+      internalID: 7203503041591554036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      how to play logo_0: 8340875084375249416
+      how to play logo_1: 5095335765139109323
+      how to play logo_10: -5840268182904816593
+      how to play logo_11: -5929302878559803326
+      how to play logo_12: 7482773610708739253
+      how to play logo_13: 6086256767648985891
+      how to play logo_14: -1470590749492941533
+      how to play logo_15: 502169488053643092
+      how to play logo_16: -5052250903974463003
+      how to play logo_17: 2657875549058689207
+      how to play logo_18: 8434394296302719545
+      how to play logo_19: -913770799670032448
+      how to play logo_2: -3531823242864582975
+      how to play logo_20: -879246371511593661
+      how to play logo_21: 8794263660795509548
+      how to play logo_22: 1445904530252406128
+      how to play logo_23: -820643553294565405
+      how to play logo_24: -573408132326787118
+      how to play logo_25: -6747119622605409868
+      how to play logo_26: -5886376698287461695
+      how to play logo_27: -1732727222352376100
+      how to play logo_28: 824449120149179267
+      how to play logo_29: 2912581395990554965
+      how to play logo_3: 1001791883018958109
+      how to play logo_30: 3621366755382819333
+      how to play logo_31: 5107813158746584289
+      how to play logo_32: -763556603561973511
+      how to play logo_33: 8207926362724095715
+      how to play logo_34: 677600447830935432
+      how to play logo_35: -3798115833362306480
+      how to play logo_36: 7203503041591554036
+      how to play logo_4: -6959553891675112431
+      how to play logo_5: 3462210754417874515
+      how to play logo_6: 2678464261612438015
+      how to play logo_7: 7904602536678341898
+      how to play logo_8: 5000456597218730823
+      how to play logo_9: 6062169137459307145
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
