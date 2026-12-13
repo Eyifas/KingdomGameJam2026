@@ -29,6 +29,13 @@ public class EnemySpawner : MonoBehaviour
     public float maximumEnemySpeed = 3f;
     public float speedIncrease = 0.2f;
 
+    [Header("Audio Settings")]
+
+    public float spawnVolume = 0.25f;
+    public float spawnSoundInterval = 0.5f;
+
+    private float nextSpawnSoundTime;
+
     public bool isBreak;
 
     private void Start()
@@ -115,6 +122,19 @@ public class EnemySpawner : MonoBehaviour
                 exitPoints[randomIndex];
 
             movement.moveSpeed = enemySpeed;
+        }
+
+        // İskelet ortaya çıkma sesi.
+        if (AudioManager.Instance != null &&
+            Time.time >= nextSpawnSoundTime)
+        {
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.skeletonSpawnSound,
+                spawnVolume
+            );
+
+            nextSpawnSoundTime =
+                Time.time + spawnSoundInterval;
         }
     }
 }

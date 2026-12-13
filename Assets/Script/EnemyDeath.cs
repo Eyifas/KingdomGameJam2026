@@ -18,6 +18,14 @@ public class EnemyDeath : MonoBehaviour
 
         isDead = true;
 
+        if (AudioManager.Instance != null)
+{
+    AudioManager.Instance.PlaySound(
+        AudioManager.Instance.skeletonDeathSound,
+        0.6f
+    );
+}
+
         // Hareketi durdur.
         EnemyMovement movement =
             GetComponent<EnemyMovement>();

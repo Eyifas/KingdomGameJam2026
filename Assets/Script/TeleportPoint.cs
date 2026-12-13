@@ -31,5 +31,13 @@ public class TeleportPoint : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
         rb.angularVelocity = 0f;
         rb.position = destination.position;
+
+        if (AudioManager.Instance != null)
+{
+    AudioManager.Instance.PlaySound(
+        AudioManager.Instance.teleportSound,
+        0.6f
+    );
+}
     }
 }

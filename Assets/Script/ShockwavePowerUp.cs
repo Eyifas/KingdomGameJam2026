@@ -28,6 +28,20 @@ public class ShockwavePowerUp : MonoBehaviour
 
         isCollected = true;
 
+        // SES EFEKTLERİ
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.pickupSound,
+                0.7f
+            );
+
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.shockwaveSound,
+                0.8f
+            );
+        }
+
         // Toplama patlaması
         if (shockwavePickupEffect != null)
         {

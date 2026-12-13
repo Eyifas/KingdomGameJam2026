@@ -26,6 +26,15 @@ public class RapidFirePowerUp : MonoBehaviour
         // Rapid Fire özelliğini başlat.
         shooting.ActivateRapidFire();
 
+        // Power-up toplama sesi.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.pickupSound,
+                0.7f
+            );
+        }
+
         Debug.Log(player.gameObject.name +
             " Rapid Fire topladı!");
 

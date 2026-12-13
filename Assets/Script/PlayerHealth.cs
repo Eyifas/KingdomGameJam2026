@@ -93,6 +93,18 @@ public class PlayerHealth : MonoBehaviour
     private Coroutine flashCoroutine;
 
     private float nextDamageTime;
+    private float nextShieldSoundTime;
+
+    private void PlayShieldHitSound()
+    {
+        if (AudioManager.Instance == null ||
+            Time.time < nextShieldSoundTime)
+            return;
+
+        AudioManager.Instance.PlaySound(
+            AudioManager.Instance.shieldHitSound, 0.6f);
+        nextShieldSoundTime = Time.time + Mathf.Max(0.1f, damageCooldown);
+    }
 
     private bool wasSeparating;
     private bool bondTintApplied;
@@ -277,6 +289,10 @@ public class PlayerHealth : MonoBehaviour
             reviveEffect.Play();
         }
 
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.healSound, 0.6f);
+
         Debug.Log(gameObject.name + " yeniden canlandı!");
     }
 
@@ -382,7 +398,13 @@ public class PlayerHealth : MonoBehaviour
         // Shield aktifken hasar alma.
         if (playerShield != null &&
             playerShield.IsShieldActive)
+        {
+            EnemyMovement blockedEnemy =
+                other.GetComponentInParent<EnemyMovement>();
+            if (blockedEnemy != null && blockedEnemy.enabled)
+                PlayShieldHitSound();
             return;
+        }
 
         EnemyMovement enemy =
             other.GetComponentInParent<EnemyMovement>();
@@ -416,7 +438,11 @@ public class PlayerHealth : MonoBehaviour
 
         if (playerShield != null &&
             playerShield.IsShieldActive)
+        {
+            if (damage > 0)
+                PlayShieldHitSound();
             return;
+        }
 
         currentHealth = Mathf.Max(
             0, currentHealth - damage
@@ -430,6 +456,10 @@ public class PlayerHealth : MonoBehaviour
         }
         else
         {
+            if (damage > 0 && AudioManager.Instance != null)
+                AudioManager.Instance.PlaySound(
+                    AudioManager.Instance.playerHitSound, 0.6f);
+
             // Yalnızca hasar alan oyuncunun görselini sars.
             if (magneticShake != null && aliveVisual != null)
             {
@@ -591,6 +621,10 @@ public class PlayerHealth : MonoBehaviour
             return;
 
         isDead = true;
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.playerDeathSound, 0.8f);
 
         reviveTimer = 0f;
         reviveProtectionUntil = 0f;

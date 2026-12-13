@@ -25,6 +25,15 @@ public class ShieldPowerUp : MonoBehaviour
 
         shield.ActivateShield();
 
+        // Power-up toplama sesi.
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.pickupSound,
+                0.7f
+            );
+        }
+
         Debug.Log(player.gameObject.name +
             " Shield topladı!");
 

@@ -14,6 +14,13 @@ public class PlayerShooting : MonoBehaviour
 
     public float spawnOffset = 0.65f;
 
+    // SES SİSTEMİ
+    [Header("Audio Settings")]
+    public float shootVolume = 0.45f;
+    public float shootSoundInterval = 0.2f;
+
+    private float nextShootSoundTime;
+
     // AIM SİSTEMİ
     public Transform aimPivot;
 
@@ -175,6 +182,19 @@ public class PlayerShooting : MonoBehaviour
                 spawnPosition;
 
             shootEffect.Emit(8);
+        }
+
+        // Ateş etme sesi.
+        if (AudioManager.Instance != null &&
+            Time.time >= nextShootSoundTime)
+        {
+            AudioManager.Instance.PlaySound(
+                AudioManager.Instance.shootSound,
+                shootVolume
+            );
+
+            nextShootSoundTime =
+                Time.time + shootSoundInterval;
         }
     }
 }
