@@ -25367,9 +25367,10 @@ MonoBehaviour:
   initialDelay: 3
   currentWave: 1
   waveDuration: 20
-  breakDuration: 2
+  breakDuration: 1
+  difficultyOffset: 2
   spawnInterval: 2.8
-  minimumSpawnInterval: 0.7
+  minimumSpawnInterval: 0.5
   startEnemySpeed: 1.4
   maximumEnemySpeed: 3
   speedIncrease: 0.1
@@ -36633,6 +36634,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1818850476}
   - component: {fileID: 1818850475}
+  - component: {fileID: 1818850482}
   - component: {fileID: 1818850481}
   - component: {fileID: 1818850477}
   - component: {fileID: 1818850480}
@@ -36872,6 +36874,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MagneticBondDamage
   damageRadius: 0.12
   checkInterval: 0.05
+--- !u!114 &1818850482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1818850474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bba88e6c2b3b74d1580b5d1ce8ed829a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MagneticRangeVisual
+  magneticBond: {fileID: 1818850475}
+  rangeColor:
+    r: 0.7
+    g: 0.4
+    b: 1
+    a: 0.43137255
+  lineWidth: 0.025
+  circleRadius: 1.5
+  segments: 100
 --- !u!1 &1831983130
 GameObject:
   m_ObjectHideFlags: 0
