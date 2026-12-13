@@ -22,9 +22,9 @@ public class EndSceneManager : MonoBehaviour
         );
 
         finalP1ScoreText.text =
-            "Kills: " + GameResults.player1Score;
+            "Kills:" + GameResults.player1Score;
 
         finalP2ScoreText.text =
-            "Kills: " + GameResults.player2Score;
+            "Kills:" + GameResults.player2Score;
     }
 }
