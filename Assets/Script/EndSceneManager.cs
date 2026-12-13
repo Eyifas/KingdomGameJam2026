@@ -17,14 +17,14 @@ public class EndSceneManager : MonoBehaviour
             GameResults.survivalTime % 60
         );
 
-        finalTimeText.text = "SURVIVAL TIME " +string.Format(
+        finalTimeText.text = string.Format(
             "{0:00}:{1:00}", minutes, seconds
         );
 
         finalP1ScoreText.text =
-            "PLAYER 1 Kills: " + GameResults.player1Score;
+            "Kills: " + GameResults.player1Score;
 
         finalP2ScoreText.text =
-            "PLAYER 2 Kills: " + GameResults.player2Score;
+            "Kills: " + GameResults.player2Score;
     }
 }
