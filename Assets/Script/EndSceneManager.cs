@@ -17,7 +17,7 @@ public class EndSceneManager : MonoBehaviour
             GameResults.survivalTime % 60
         );
 
-        finalTimeText.text = "Your Score " + string.Format(
+        finalTimeText.text = "Your Score  " + string.Format(
             "{0:00}:{1:00}", minutes, seconds
         );
 
